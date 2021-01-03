@@ -4,7 +4,8 @@
 [Requirements](https://github.com/bats3c/shad0w/wiki#requirements)  
 [Installation](https://github.com/bats3c/shad0w/wiki#installation)  
 [Starting shad0w](https://github.com/bats3c/shad0w/wiki#starting-shad0w)  
-[Beacons](https://github.com/bats3c/shad0w/wiki#beacons)
+[Beacons](https://github.com/bats3c/shad0w/wiki#beacons)  
+[Payloads](https://github.com/bats3c/shad0w/wiki#payloads)  
 
 ***
 
