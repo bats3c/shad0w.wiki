@@ -126,7 +126,7 @@ It has been tested on:
     x64 Windows 8.1, x64 Windows 10 (Pro & Enterprise)                                                                                                  
     x64 Windows Server 2019                                                                                                                             
 It may work on other systems as well.                                                                                                                   
-                                                                                                                                                        
+
 [+] Created beacon.exe (340992 bytes)
 ```
 
