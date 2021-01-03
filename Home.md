@@ -166,7 +166,7 @@ By using the -k flag, you are able to tell the C2 to use different keys. You are
 
 ### Certificate
 
-By using the -c flag, you are able to tell the C2 to use different certificates. You are also able generate new defaults by running make in the `certs` directory.
+By using the -c flag, you are able to tell the C2 to use different certificates. You are also able generate new defaults by running `make` in the `certs` directory.
 
 ## Mirroring Website
 
