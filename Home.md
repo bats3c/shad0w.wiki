@@ -1,28 +1,47 @@
 ## Introduction
 
-Post exploitation is large part of a red team engagement. While many organisations begin to mature and start to deploy a range of sophisticated Endpoint Detection & Response solutions (EDR) onto their networks, it requires us, as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operatate on their networks. That is why today, I am releasing shad0w.
+Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. That is why I am releasing shad0w.
 
-shad0w is a post exploitation framework which is designed to operate covertly on such networks, providing the operator with much greater control over their engagements. In the past I have went into detail about some of the methods and techniques shad0w uses. This blog is going to serve as documentation for how to use shad0w, I will keep it up to date with the new features that come out in the future.
+shad0w is a post exploitation framework that is designed to operate covertly on advanced networks, providing the operator with much greater control over their engagements. This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
+
+## Requirements
+
+shad0w is designed to be run inside Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
+
+```
+sudo apt install -y docker.io
+sudo systemctl enable docker --now
+docker
+```
 
 ## Installation
 
-shad0w is designed to be run inside Docker, this is to make life easier for the operator as it has some very specific dependencies which are required for it to work correctly. Installation is very simple, just requiring the two commands shown below.
-
-`
-git clone https://github.com/bats3c/shad0w.git && cd shad0w  
+```
+git clone https://github.com/bats3c/shad0w.git  
+cd shad0w  
 sudo ./shad0w install
-`
+```
 
-This will build the a Docker container named shad0w. It will take roughly 10 minutes to build.
+It will take roughly 10 minutes to build a Docker container called shad0w. 
 
-Once this has finished you will be able to use the shad0w command. This command should be used to launch shad0w rather than doing it manually via Docker.
+## Starting shad0w
 
-Once installed the below command
+Once the build is finished, you will be able to use the shad0w command. This command should be used to launch shad0w rather than doing it manually via Docker.
 
-$ shad0w --help
-Should give this output
+```
+shad0w --help
+usage: shad0w [-h] {listen,beacon,update} ...
 
-shad0w_help
+positional arguments:
+  {listen,beacon,update}
+                        shad0w C2 functions
+    listen              Tell shad0w to listen for connections
+    beacon              Tell shad0w to create a beacon
+    update              Update shad0w
+
+optional arguments:
+  -h, --help            show this help message and exit
+```
 
 ## Beacons
 
