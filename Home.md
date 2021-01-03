@@ -252,35 +252,40 @@ When you interact with a beacon, a white bar at the bottom of the Terminal will 
 
 [screenshot]
 
-Use `help` to list the available commands.
+Use `help` to show the available commands.
 
-### Using the File System
+### File System
 
-With an active shad0w beacon it is very easy to interact with the hosts file system. This can be done using similar commands to the linux command line.
+Use familiar Linux commands to interact with a target's file system.
 
-To list the files in a directory you can use the ls command.
+Use `ls` to show files in a directory.
 
+```
 shad0w(SYSTEM@DC01) ≫ ls
 shad0w(SYSTEM@DC01) ≫ ls C:\Users
-shad0w_ls-1
+```
 
-You can change the current directory with the cd command.
+Use `cd` to change the current directory.
 
+```
 shad0w(SYSTEM@DC01) ≫ cd C:\Users
-shad0w_cd
+```
 
-Its also possible to display the current directory and delete files.
+Use `pwd` to print the current working directory.
+Use `rm` to delete files.
 
+```
 shad0w(SYSTEM@DC01) ≫ pwd
-shad0w(SYSTEM@DC01) ≫ rm deleteme.txt
-shad0w_pwd_rm
+shad0w(SYSTEM@DC01) ≫ rm notes.txt
+```
 
-You can create directories with the mkdir command
+Use `mkdir` to create a new directory.
 
-shad0w(SYSTEM@DC01) ≫ mkdir DirectoryName
-shad0w_mkdir
+```
+shad0w(SYSTEM@DC01) ≫ mkdir tools
+```
 
-## Process Management
+### Process Management
 
 It's important that once you have an active beacon you are not confined to a single process and are able to list, migrate and spawn new beacons and processes as much as you see fit. It's possible to do all of this with shad0w.
 
