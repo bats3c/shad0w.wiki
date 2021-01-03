@@ -168,13 +168,13 @@ By using the -k flag, you are able to tell the C2 to use different keys. You are
 
 By using the -c flag, you are able to tell the C2 to use different certificates. You are also able generate new defaults by running `make` in the `certs` directory.
 
-## Mirroring Website
+### Mirror
 
-The C2 provides the ability to live proxy a website, so if connected to by a web browser the C2 will proxy all content to and from the website its mirroring. This can be set up by using the -m flag.
+The C2 provides the ability to live proxy a website. If connected to by a web browser, the C2 will proxy all content to and from the website its mirroring. This option is set with the -m flag.
 
-## Debug Mode
+### Debug Mode
 
-Toggle with the -d flag.
+This option is set with the -d flag.
 
 ## Setting the Endpoint
 
