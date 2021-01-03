@@ -1,3 +1,11 @@
+# Table of Contents
+
+[Introduction]https://github.com/bats3c/shad0w/wiki#introduction
+[Requirements]https://github.com/bats3c/shad0w/wiki#requirements
+[Installation]https://github.com/bats3c/shad0w/wiki#installation
+
+***
+
 # Introduction
 
 Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. This is why shad0w was built.
