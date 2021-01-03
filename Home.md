@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. This is why shad0w was built.
 
@@ -6,7 +6,7 @@ shad0w is a post exploitation framework that is designed to operate covertly on 
 
 This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
 
-## Requirements
+# Requirements
 
 shad0w is designed to be ran inside of Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
 
@@ -16,7 +16,7 @@ sudo systemctl enable docker --now
 docker
 ```
 
-## Installation
+# Installation
 
 ```
 git clone https://github.com/bats3c/shad0w.git  
@@ -26,7 +26,7 @@ sudo ./shad0w install
 
 It takes about 10 minutes to build a Docker container called shad0w. 
 
-## Starting shad0w
+# Starting shad0w
 
 Once the build is finished, you will be able to use the shad0w command. This command should be used to launch shad0w rather than running it manually via Docker.
 
@@ -45,7 +45,7 @@ optional arguments:
   -h, --help            show this help message and exit
 ```
 
-## Beacons
+# Beacons
 
 shad0w implants are called beacons. There are two types of beacons:
 * Secure beacons are designed to operate in environments where it is vital to remain undetected.
@@ -88,7 +88,7 @@ Currently there is only support for 64-bit Windows. In the future, there will be
 
 ### Address
 
-The IP address or domain that the beacon will connect back to. This can either be a redirector or the C2 depending on your tradecraft. This option can be set with the -H flag.
+The IP address or domain that the beacon will connect back to. This can either be a redirector or the C2 depending on your tradecraft. This option is set with the -H flag.
 
 ### Port
 
@@ -100,11 +100,11 @@ The delay between callbacks that the beacon will make. By default, this is set t
 
 ### Format
 
-The format of the beacon. Currently there are 4 different formats: EXE, DLL, PowerShell and ShellCode. They correspond to exe, dll, psh and raw respectively. This option can be set with the -f flag.
+The format of the beacon. Currently there are 4 different formats: EXE, DLL, PowerShell and ShellCode. They correspond to exe, dll, psh and raw respectively. This option is set with the -f flag.
 
 ### Output
 
-The file used to store the generated beacon. This option can be set with the -o flag.
+The file used to store the generated beacon. This option is set with the -o flag.
 
 ### No Shrink
 
@@ -130,7 +130,7 @@ It may work on other systems as well.
 [+] Created beacon.exe (340992 bytes)
 ```
 
-## Setting Up the C2
+# Setting Up the C2
 
 Each user must spin up their own C2 instance. This is done by using the `listen` argument when calling shad0w.
 
@@ -152,13 +152,21 @@ optional arguments:
                         The endpoint shad0w modules will callback to
 ```
 
-## Address & Port
+### Address
 
-The address and port that the C2 will listen on are both handled by the flags -a and -p flags respectively.
+The IP address that the C2 will listen on. This option is set with the -a flag.
 
-## Custom Certificates
+### Port
 
-By using the -k and -c flags you are able to tell the C2 to use different certificates and keys. You are also able generate new defualts by running make in the certs/ directory.
+The port that the C2 will listen on. This option is set with the -p flag.
+
+### Key
+
+By using the -k flag, you are able to tell the C2 to use different keys. You are also able generate new defaults by running `make` in the `certs` directory.
+
+### Certificate
+
+By using the -c flag, you are able to tell the C2 to use different certificates. You are also able generate new defaults by running make in the `certs` directory.
 
 ## Mirroring Website
 
