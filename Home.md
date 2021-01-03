@@ -70,13 +70,11 @@ optional arguments:
   -d, --debug           Start debug mode
 ```
 
-Each beacon has a static and staged payload option. Static payloads are self contained and store all the beacon code inside.  This will cause them to be much larger. Staged payloads only contain a stub, which will download and execute the rest of the payload.
+Beacon has two payload options:
+* Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger.
+* Staged payloads only contain a stub, which will download and execute the rest of the payload.
 
 There is also support for Metasploit reverse_https stagers, which will be covered in more detail later.
-
-The general format for generating a beacon is as follows.
-
-<more info here>
 
 ### Payload
 
