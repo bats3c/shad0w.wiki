@@ -50,7 +50,25 @@ optional arguments:
 shad0w implants are called beacons. There are two types of beacons: secure and insecure.
 Secure beacons are designed to operate in environments where it is vital to remain undetected. Insecure beacons are for environments where security is much more relaxed.
 
-shad0w_beacon_help
+```
+shad0w beacon --help
+usage: shad0w beacon [-h] -p PAYLOAD -H ADDRESS [-P PORT] [-j JITTER] -f {raw,exe,psh,dll} -o OUT [-n] [-d]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -p PAYLOAD, --payload PAYLOAD
+                        Beacon payload to use
+  -H ADDRESS, --address ADDRESS
+                        Address the beacon will connect to
+  -P PORT, --port PORT  Port the beacon will connect on
+  -j JITTER, --jitter JITTER
+                        Jitter the beacon should use when connecting back
+  -f {raw,exe,psh,dll}, --format {raw,exe,psh,dll}
+                        Format to store the beacon payload as
+  -o OUT, --out OUT     File to store the beacon in
+  -n, --no-shrink       Leave the file at its final size, do not attempt to shrink it
+  -d, --debug           Start debug mode
+```
 
 Each beacon has a static and staged payload option. Static payloads are self contained and store all the beacon code inside.  This will cause them to be much larger. Staged payloads only contain a stub, which will download and execute the rest of the payload.
 
