@@ -1,12 +1,14 @@
 ## Introduction
 
-Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. That is why I am releasing shad0w.
+Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. This is why shad0w was built.
 
-shad0w is a post exploitation framework that is designed to operate covertly on advanced networks, providing the operator with much greater control over their engagements. This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
+shad0w is a post exploitation framework that is designed to operate covertly on advanced networks, providing the operator with much greater control over their engagements.
+
+This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
 
 ## Requirements
 
-shad0w is designed to be run inside Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
+shad0w is designed to be ran inside of Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
 
 ```
 sudo apt install -y docker.io
@@ -22,11 +24,11 @@ cd shad0w
 sudo ./shad0w install
 ```
 
-It will take roughly 10 minutes to build a Docker container called shad0w. 
+It takes about 10 minutes to build a Docker container called shad0w. 
 
 ## Starting shad0w
 
-Once the build is finished, you will be able to use the shad0w command. This command should be used to launch shad0w rather than doing it manually via Docker.
+Once the build is finished, you will be able to use the shad0w command. This command should be used to launch shad0w rather than running it manually via Docker.
 
 ```
 shad0w --help
@@ -46,39 +48,41 @@ optional arguments:
 ## Beacons
 
 shad0w implants are called beacons. There are two types of beacons: secure and insecure.
-Secure beacons are designed to operate in environments where it is vital to remain undetected where as insecure beacons are for environments where the security is much more relaxed.
+Secure beacons are designed to operate in environments where it is vital to remain undetected. Insecure beacons are for environments where security is much more relaxed.
 
 shad0w_beacon_help
 
-Each beacon has a static and staged payload option. static payloads will store all the beacon code inside it so will be much larger. Where as staged payloads only contain a stub which will download and execute the rest of the payload.
+Each beacon has a static and staged payload option. Static payloads are self contained and store all the beacon code inside.  This will cause them to be much larger. Staged payloads only contain a stub, which will download and execute the rest of the payload.
 
-There is also support for metasploits reverse_https stagers, I will go into more detail about this later in this post.
+There is also support for Metasploit reverse_https stagers, which will be covered in more detail later.
 
 The general format for generating a beacon is as follows.
 
+<more info here>
+
 ## Payload
 
-This is controlled via the -p flag and is in the format arch / os / security / static. For example to generate a 64-bit secure staged Windows beacon, the payload string would be x64/windows/secure and to create a static version it would be x64/windows/secure/static. Currently there is only support for 64-bit Windows but in the future there will be a much wider range of architectures and operating systems supported.
+The payload is controlled via the -p flag and is in the format: arch / os / security / static. For example, to generate a 64-bit secure staged Windows beacon, the payload string would be x64/windows/secure. To create a static version it would be x64/windows/secure/static. Currently there is only support for 64-bit Windows. In the future, there will be a much wider range of architectures and operating systems supported.
 
 ## Address
 
-This is the IP/domain that the beacon will connect back to. It can either be a redirector or the C2 depending on your tradecraft. Its controlled by the -H flag.
+The IP/domain that the beacon will connect back to. It can either be a redirector or the C2 depending on your tradecraft. This can be set with the -H flag.
 
 ## Port
 
-The port that the beacon will call back on. By defualt this is set to 443 though this can be overridden by using the -P flag.
+The port that the beacon will call back on. By default, it is set to 443. This can be changed with the -P flag.
 
 ## Jitter
 
-The jitter is the delay between callbacks that the beacon will make. By defualt it is set to 1 second but this value can be changed via the -j flag.
+Jitter is the delay between callbacks that the beacon will make. By default, it is set to 1 second. This can be changed with the -j flag.
 
 ## Format
 
-This is the format of the beacon. Currently there are 4 different formats; EXE, DLL, Powershell, ShellCode. They correspond to exe, dll, psh and raw respectively. Its controlled via the -f flag.
+This is the format of the beacon. Currently there are 4 different formats: EXE, DLL, PowerShell and ShellCode. They correspond to exe, dll, psh and raw respectively. This can be set with the -f flag.
 
 ## Output
 
-This is the file to store the generated beacon in.
+This is the file to store the generated beacon in. This can be set with the -o flag.
 
 ## No Shrink
 
