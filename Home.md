@@ -72,7 +72,7 @@ optional arguments:
 ```
 
 Beacons have two payload options:
-* Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger.
+* Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger in size.
 * Staged payloads only contain a stub, which will download and execute the rest of the payload.
 
 There is also support for Metasploit reverse_https stagers, which will be covered in more detail later.
