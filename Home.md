@@ -132,7 +132,7 @@ It may work on other systems as well.
 
 ## Setting Up the C2
 
-Although a teamserver is coming soon currently each user has to spin up their own C2 instance. This is done using the listen argument when calling shad0w.
+Each user must spin up their own C2 instance. This is done by using the `listen` argument when calling shad0w.
 
 ```
 shad0w listen --help
