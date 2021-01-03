@@ -180,7 +180,9 @@ This option is set with the -d flag.
 
 The first place the beacon will callback to. This can either be a redirector or the C2 depending on your tradecraft. This should be the same option you set for -H when creating a beacon. This option is set with the -e flag.
 
-The below command is an example of spinning up a C2 server. It takes about 10 seconds to compile fresh payloads for use with stagers and exploits.
+### Example
+
+It takes about 10 seconds to compile fresh payloads for use with stagers and exploits.
 
 ```
 shad0w listen -e 192.168.1.5                                                                                                                  
