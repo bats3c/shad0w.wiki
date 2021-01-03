@@ -134,10 +134,23 @@ It may work on other systems as well.
 
 Although a teamserver is coming soon currently each user has to spin up their own C2 instance. This is done using the listen argument when calling shad0w.
 
-$ shad0w listen --help
-shad0w_listen_help-1
+```
+shad0w listen --help
+usage: shad0w listen [-h] [-a ADDRESS] [-p PORT] [-k KEY] [-c CERT] [-m MIRROR] [-d] [-e ENDPOINT]
 
-Some options for setting up the C2 are below.
+optional arguments:
+  -h, --help            show this help message and exit
+  -a ADDRESS, --address ADDRESS
+                        Address shad0w will listen on (default will be 0.0.0.0)
+  -p PORT, --port PORT  Port the C2 will bind to (default is 443)
+  -k KEY, --key KEY     Private key for the HTTPS server
+  -c CERT, --cert CERT  Certificate for the HTTPS server
+  -m MIRROR, --mirror MIRROR
+                        Website to mirror for if a client connects to the C2 via a web browser
+  -d, --debug           Start debug mode
+  -e ENDPOINT, --endpoint ENDPOINT
+                        The endpoint shad0w modules will callback to
+```
 
 ## Address & Port
 
