@@ -60,35 +60,35 @@ The general format for generating a beacon is as follows.
 
 <more info here>
 
-## Payload
+### Payload
 
 The payload is controlled via the -p flag and is in the format: arch / os / security / static. For example, to generate a 64-bit secure staged Windows beacon, the payload string would be x64/windows/secure. To create a static version it would be x64/windows/secure/static. Currently there is only support for 64-bit Windows. In the future, there will be a much wider range of architectures and operating systems supported.
 
-## Address
+### Address
 
 The IP/domain that the beacon will connect back to. It can either be a redirector or the C2 depending on your tradecraft. This can be set with the -H flag.
 
-## Port
+### Port
 
 The port that the beacon will call back on. By default, it is set to 443. This can be changed with the -P flag.
 
-## Jitter
+### Jitter
 
 Jitter is the delay between callbacks that the beacon will make. By default, it is set to 1 second. This can be changed with the -j flag.
 
-## Format
+### Format
 
 This is the format of the beacon. Currently there are 4 different formats: EXE, DLL, PowerShell and ShellCode. They correspond to exe, dll, psh and raw respectively. This can be set with the -f flag.
 
-## Output
+### Output
 
 This is the file to store the generated beacon in. This can be set with the -o flag.
 
-## No Shrink
+### No Shrink
 
 Because of the JSON library the beacons use they can be quite big. The reduce the size when being generated the EXE will be compressed via UPX then some obfuscation methods are used to hide the fact UPX was used. To skip out this stage you can use the -n flag.
 
-## Debug Mode
+### Debug Mode
 
 To compile the beacon in debug mode use the -d flag.
 
