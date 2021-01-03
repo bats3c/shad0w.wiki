@@ -72,17 +72,17 @@ optional arguments:
 ```
 
 Beacons have two payload options:
-* Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger in size.
 * Staged payloads only contain a stub, which will download and execute the rest of the payload.
+* Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger in size.
 
 There is also support for Metasploit reverse_https stagers, which will be covered in more detail later.
 
 ### Payload
 
-The payload is controlled via the -p flag and is in the format: arch / os / security / static.
+The payload is controlled with the -p flag. The format consists of arch / os / security / static.
 
 To generate a 64-bit secure staged Windows beacon, the payload string would be `x64/windows/secure`.  
-To generate a static version, the payload string would be `x64/windows/secure/static`. 
+To generate a static beacon, the payload string would be `x64/windows/secure/static`. 
 
 Currently there is only support for 64-bit Windows. In the future, there will be a much wider range of architectures and operating systems supported.
 
