@@ -88,7 +88,7 @@ Currently there is only support for 64-bit Windows. In the future, there will be
 
 ### Address
 
-The IP address or domain that the beacon will connect back to. This can either be a redirector or the C2 depending on your tradecraft. This option is set with the -H flag.
+The IP address or domain that the beacon will callback to. This can either be a redirector or the C2 depending on your tradecraft. This option is set with the -H flag.
 
 ### Port
 
@@ -176,18 +176,28 @@ The C2 provides the ability to live proxy a website. If connected to by a web br
 
 This option is set with the -d flag.
 
-## Setting the Endpoint
+### Endpoint
 
-It is important to set the endpoint. This is the first place the beacon will callback to, either a redirector or the C2. Whatever you set as the -H when creating the beacon should be set as the C2 endpoint via the -e flag.
+The first place the beacon will callback to. This can either be a redirector or the C2 depending on your tradecraft. This should be the same option you set for -H when creating a beacon. This option is set with the -e flag.
 
-The below command is an example of spinning up a C2 server. It will take roughly 20-30 seconds as it will compile fresh payloads for use with stagers and exploits.
+The below command is an example of spinning up a C2 server. It takes about 10 seconds to compile fresh payloads for use with stagers and exploits.
 
-$ shad0w listen -e 192.168.1.5
-This will be the interface you will be presented with once the C2 has loaded.
+```
+shad0w listen -e 192.168.1.5                                                                                                                  
+                                                                                                    
+███████╗██╗  ██╗ █████╗ ██████╗  ██████╗ ██╗    ██╗
+██╔════╝██║  ██║██╔══██╗██╔══██╗██╔═████╗██║    ██║
+███████╗███████║███████║██║  ██║██║██╔██║██║ █╗ ██║
+╚════██║██╔══██║██╔══██║██║  ██║████╔╝██║██║███╗██║
+███████║██║  ██║██║  ██║██████╔╝╚██████╔╝╚███╔███╔╝
+╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚══╝╚══╝
 
-shad0w_listen_use
+[i] Starting HTTPS server (0.0.0.0:443)
+shad0w ≫
+No Active Beacon
+```
 
-## Catching Meterpreter Callbacks
+# Catching Meterpreter Callbacks
 
 Instead of rewriting every metasploit exploit and modules, I figured the more sane option would be to add support for metasploit stagers allowing you to load a shad0w beacon instead of meterpreter. Doing this only requires you to follow a couple extra steps.
 
