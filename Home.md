@@ -47,8 +47,9 @@ optional arguments:
 
 ## Beacons
 
-shad0w implants are called beacons. There are two types of beacons: secure and insecure.
-Secure beacons are designed to operate in environments where it is vital to remain undetected. Insecure beacons are for environments where security is much more relaxed.
+shad0w implants are called beacons. There are two types of beacons:
+* Secure beacons are designed to operate in environments where it is vital to remain undetected.
+* Insecure beacons are for environments where security is much more relaxed.
 
 ```
 shad0w beacon --help
@@ -70,7 +71,7 @@ optional arguments:
   -d, --debug           Start debug mode
 ```
 
-Beacon has two payload options:
+Beacons have two payload options:
 * Static payloads are self contained and store all the beacon code inside. This will cause the payload to be much larger.
 * Staged payloads only contain a stub, which will download and execute the rest of the payload.
 
