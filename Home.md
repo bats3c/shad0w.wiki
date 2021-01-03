@@ -79,7 +79,12 @@ There is also support for Metasploit reverse_https stagers, which will be covere
 
 ### Payload
 
-The payload is controlled via the -p flag and is in the format: arch / os / security / static. For example, to generate a 64-bit secure staged Windows beacon, the payload string would be x64/windows/secure. To create a static version it would be x64/windows/secure/static. Currently there is only support for 64-bit Windows. In the future, there will be a much wider range of architectures and operating systems supported.
+The payload is controlled via the -p flag and is in the format: arch / os / security / static.
+
+To generate a 64-bit secure staged Windows beacon, the payload string would be `x64/windows/secure`.  
+To generate a static version, the payload string would be `x64/windows/secure/static`. 
+
+Currently there is only support for 64-bit Windows. In the future, there will be a much wider range of architectures and operating systems supported.
 
 ### Address
 
