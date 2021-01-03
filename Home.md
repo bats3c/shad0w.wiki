@@ -224,31 +224,37 @@ shad0w ≫ set -v MsfUriSize -d 1337
 
 When the Metasploit module is ran, if it executes successfully you will be receive a shad0w beacon.
 
-shad0w_msf_intergration.png
+[screenshot]
 
-shad0w_msf_shad0w-2.png
+[screenshot]
 
-## Interacting with Beacons
+# Interacting with Beacons
 
-Interacting and using beacons is very simple and is done using commands via the CLI.
+Interacting with beacons is very simple.
 
-The beacons command is used to list and interact with a beacon. You can use it to list the current beacons.
+The `beacons` command is used to list and interact with beacons.
 
+```
 shad0w ≫ beacons
-shad0w_beacons_1
+```
 
-To then interact with the beacon you use the -i flag with the beacon number.
+[screenshot]
 
+To interact with a beacon, use the -i flag with the beacon number.
+
+```
 shad0w ≫ beacons -i 1
-shad0w_beacons_2
+```
 
-When you interact with a beacon the bar at the bottom of your terminal will appear holding information about the beacon.
+[screenshot]
 
-shad0w_bottom_bar-1
+When you interact with a beacon, a white bar at the bottom of the Terminal will appear holding information about the beacon.
 
-To list the available commands you can use help. There are 40 currently available commands.
+[screenshot]
 
-Using the file system
+Use `help` to list the available commands.
+
+### Using the File System
 
 With an active shad0w beacon it is very easy to interact with the hosts file system. This can be done using similar commands to the linux command line.
 
