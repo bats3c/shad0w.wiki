@@ -1,12 +1,9 @@
 # Table of Contents
 
-[Introduction](https://github.com/bats3c/shad0w/wiki#introduction)
-
-[Requirements](https://github.com/bats3c/shad0w/wiki#requirements)
-
-[Installation](https://github.com/bats3c/shad0w/wiki#installation)
-
-[Starting shad0w](https://github.com/bats3c/shad0w/wiki#starting-shad0w)
+[Introduction](https://github.com/bats3c/shad0w/wiki#introduction)  
+* [Requirements](https://github.com/bats3c/shad0w/wiki#requirements)  
+* [Installation](https://github.com/bats3c/shad0w/wiki#installation)  
+* [Starting shad0w](https://github.com/bats3c/shad0w/wiki#starting-shad0w)
 
 [Beacons](https://github.com/bats3c/shad0w/wiki#beacons)  
 * [Payload](https://github.com/bats3c/shad0w/wiki#payload)  
@@ -38,7 +35,7 @@ shad0w is a post exploitation framework that is designed to operate covertly on 
 
 This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
 
-# Requirements
+### Requirements
 
 shad0w is designed to be ran inside of Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
 
@@ -48,7 +45,7 @@ sudo systemctl enable docker --now
 docker
 ```
 
-# Installation
+### Installation
 
 ```
 git clone https://github.com/bats3c/shad0w.git  
@@ -58,7 +55,7 @@ sudo ./shad0w install
 
 It takes about 10 minutes to build a Docker container called shad0w. 
 
-# Starting shad0w
+### Starting shad0w
 
 Once the build is finished, you will be able to use the shad0w command. This command should be used to launch shad0w rather than running it manually via Docker.
 
