@@ -31,6 +31,7 @@
 [Interacting with Beacons](https://github.com/bats3c/shad0w/wiki#interacting-with-beacons)  
 * [File System](https://github.com/bats3c/shad0w/wiki#file-system)  
 * [Process Management](https://github.com/bats3c/shad0w/wiki#process-management)  
+* [Privilege Escalation](https://github.com/bats3c/shad0w/wiki#privilege-escalation)  
 ***
 
 # Introduction
@@ -355,20 +356,20 @@ shad0w(SYSTEM@DC01) ≫ shinject -p 8725 -f shellcode.bin
 shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
 ```
 
-# Privilege Escalation
+### Privilege Escalation
 
-There is built in support for privilage escalation via the elevate command. To list the avaliable exploits you can use the -l command and the -c an -u to both check and use an exploit
+Use `elevate` for privilege escalation.  
+   -l     Show exploits  
+   -c     Check exploit  
+   -u     Use exploit
 
+```
 shad0w(LOCAL SERVICE@DC01) ≫ elevate -l
 shad0w(LOCAL SERVICE@DC01) ≫ elevate -c system_printspoofer
 shad0w(LOCAL SERVICE@DC01) ≫ elevate -u system_printspoofer
-Using the above commands you can see how we went from a beacon with the LOCAL SERVICE permissions to the machine account DC01$
+```
 
-shad0w_elevate
-
-In the future I will be writing more exploits.
-
-## In-Memory Code Execution
+### In-Memory Code Execution
 
 It's possible to execute .NET assemblies, EXEs, DLLs, VBS, JS or XSLs files inside memory. This is possible via the execute command. The file must be passed via the -f flag and any arguments via the -p flag
 
