@@ -520,4 +520,4 @@ shad0w(SYSTEM@DC01) ≫ die -y
 
 # The Future
 
-I am working on implementing a team server and GUI clients along with some cool new features. If you want to help with the development, feel free to make pull requests or DM me on twitter @_batsec_ or on Discord at Porchetta Industries on the shad0w channel.
+I am working on implementing a team server and GUI clients along with some cool new features. If you want to help with the development, feel free to make pull requests or DM me on twitter @_batsec_ or on Discord at Porchetta Industries server on the shad0w channel.
