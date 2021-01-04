@@ -372,7 +372,7 @@ shad0w(LOCAL SERVICE@DC01) ≫ elevate -u system_printspoofer
 
 ### In Memory Code Execution
 
-Use `execute` to execute .NET assemblies, EXEs, DLLs, VBS, JS or XSLs files in memory.  
+Use `execute` to execute .NET assemblies, DLLs, EXEs, JS, VBS or XSL files in memory.  
 The file must be passed with the -f flag and any arguments with the -p flag.
 
 ```
