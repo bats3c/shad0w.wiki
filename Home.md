@@ -312,7 +312,7 @@ Use `mkdir` to create a new directory.
 
 It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
 
-Use `getpid` to get information about the process a beacon is running in.
+Use `getpid` to get information about the current process a beacon is running in.
 
 ![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
 
