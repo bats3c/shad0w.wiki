@@ -313,7 +313,7 @@ shad0w(SYSTEM@DC01) ≫ ls
 shad0w(SYSTEM@DC01) ≫ ls C:\Users
 ```
 
-[screenshot]
+![ls](http://blog.dylan.codes/content/images/2020/09/shad0w_ls-1.png)
 
 Use `cd` to change the current directory.
 
@@ -321,7 +321,7 @@ Use `cd` to change the current directory.
 shad0w(SYSTEM@DC01) ≫ cd C:\Users
 ```
 
-[screenshot]
+![cd](http://blog.dylan.codes/content/images/2020/09/shad0w_cd.png)
 
 Use `pwd` to print the current working directory.
 Use `rm` to delete files.
@@ -331,7 +331,7 @@ shad0w(SYSTEM@DC01) ≫ pwd
 shad0w(SYSTEM@DC01) ≫ rm notes.txt
 ```
 
-[screenshot]
+![rm](http://blog.dylan.codes/content/images/2020/09/shad0w_pwd_rm.png)
 
 Use `mkdir` to create a new directory.
 
@@ -339,7 +339,7 @@ Use `mkdir` to create a new directory.
 shad0w(SYSTEM@DC01) ≫ mkdir tools
 ```
 
-[screenshot]
+![mkdir](http://blog.dylan.codes/content/images/2020/09/shad0w_mkdir.png)
 
 ### Process Management
 
