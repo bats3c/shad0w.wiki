@@ -34,6 +34,7 @@
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki#privilege-escalation)  
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki#in-memory-code-execution)  
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki#socks-proxy)  
+* [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki#unmanaged-powershell)  
 ***
 
 # Introduction
