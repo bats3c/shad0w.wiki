@@ -349,12 +349,7 @@ Use `elevate` with the following flags for privilege escalation:
 Use `execute` to execute .NET assemblies, DLLs, EXEs, JS, VBS or XSL files in memory.  
 The file must be passed with the -f flag and any arguments with the -p flag.
 
-```
-shad0w(SYSTEM@DC01) ≫ execute -f bin/mimikatz.x64.exe
-shad0w(SYSTEM@DC01) ≫ execute -f bin/mimikatz.x64.exe -p coffee
-```
-
-[screenshot]
+![execute](http://blog.dylan.codes/content/images/2020/09/shad0w_execute.png)
 
 ### SOCKS Proxy
 
