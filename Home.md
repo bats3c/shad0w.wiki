@@ -14,6 +14,15 @@
 * [No Shrink](https://github.com/bats3c/shad0w/wiki#no-shrink)  
 * [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode)  
 * [Example](https://github.com/bats3c/shad0w/wiki#example)  
+[Setting Up the C2](https://github.com/bats3c/shad0w/wiki#setting-up-the-c2)  
+* [Address](https://github.com/bats3c/shad0w/wiki#address-1)  
+* [Port](https://github.com/bats3c/shad0w/wiki#port-1)  
+* [Key](https://github.com/bats3c/shad0w/wiki#key)  
+* [Certificate](https://github.com/bats3c/shad0w/wiki#certificate)  
+* [Mirror](https://github.com/bats3c/shad0w/wiki#mirror)  
+* [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode-1)  
+* [Endpoint](https://github.com/bats3c/shad0w/wiki#endpint)  
+* [Example](https://github.com/bats3c/shad0w/wiki#example-1)  
 ***
 
 # Introduction
