@@ -292,7 +292,7 @@ Use `help` to show the available commands.
 
 Shad0w uses Linux style commands to interact with a target's file system.
 
-Use `ls` to show files in a directory.
+Use `ls` to list files in a directory.
 
 ![ls](http://blog.dylan.codes/content/images/2020/09/shad0w_ls-1.png)
 
