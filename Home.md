@@ -324,7 +324,7 @@ shad0w(SYSTEM@DC01) ≫ mkdir tools
 
 It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
 
-Use `getpid` to get information about the process the beacon is running in.
+Use `getpid` to get information about the process a beacon is running in.
 
 ```
 shad0w(SYSTEM@DC01) ≫ getpid
