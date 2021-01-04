@@ -322,12 +322,12 @@ shad0w(SYSTEM@DC01) ≫ cd C:\Users
 
 ![cd](http://blog.dylan.codes/content/images/2020/09/shad0w_cd.png)
 
-Use `pwd` to print the current working directory.
+Use `pwd` to print the current working directory.  
 Use `rm` to delete files.
 
 ```
-shad0w(SYSTEM@DC01) ≫ pwd
-shad0w(SYSTEM@DC01) ≫ rm notes.txt
+shad0w(SYSTEM@DC01) ≫ pwd  
+shad0w(SYSTEM@DC01) ≫ rm deleteme.txt
 ```
 
 ![rm](http://blog.dylan.codes/content/images/2020/09/shad0w_pwd_rm.png)
