@@ -400,9 +400,9 @@ shad0w(SYSTEM@DC01) ≫ sharpdump
 shad0w(SYSTEM@DC01) ≫ sharpchrome
 ```
 
-[screenshot]
+![rubeus](http://blog.dylan.codes/content/images/2020/09/shad0w_rubeus.png)
 
-Using these modules, it is possible to perform a range of lateral movement techniques with ease.
+Using these modules, it is possible to perform a wide range of lateral movement techniques.
 
 ### BloodHound
 
