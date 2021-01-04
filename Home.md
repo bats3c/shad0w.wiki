@@ -1,6 +1,6 @@
 # Table of Contents
 
-[Introduction](https://github.com/bats3c/shad0w/wiki#introduction)  
+[Overview](https://github.com/bats3c/shad0w/wiki#overview)  
 * [Requirements](https://github.com/bats3c/shad0w/wiki#requirements)  
 * [Installation](https://github.com/bats3c/shad0w/wiki#installation)  
 * [Starting shad0w](https://github.com/bats3c/shad0w/wiki#starting-shad0w)
@@ -40,17 +40,17 @@
 * [BloodHound](https://github.com/bats3c/shad0w/wiki#bloodhound)  
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki#mimikatz)  
 * [Killing a Beacon](https://github.com/bats3c/shad0w/wiki#killing-a-beacon)
-
-[The Future](https://github.com/bats3c/shad0w/wiki#the-future)  
 ***
 
-# Introduction
+# Overview
 
 Post exploitation is large part of a red team engagement. While many organizations begin to mature and start to deploy a wide range of sophisticated Endpoint Detection & Response (EDR) solutions onto their networks, it requires us as attackers to also mature. We need to upgrade our arsenal to give us the capabilities to successfully operate on advanced networks. This is why shad0w was built.
 
 shad0w is a post exploitation framework that is designed to operate covertly on advanced networks, providing the operator with much greater control over their engagements.
 
 This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
+
+In the future, I will be working on implementing a team server and GUI clients along with some cool new features.
 
 If you want to help with the development, feel free to make pull requests or DM me on twitter @_batsec_ or on Discord at the Porchetta Industries server on the shad0w channel.
 
@@ -518,7 +518,3 @@ shad0w(SYSTEM@DC01) ≫ die -y
 ```
 
 [screenshot]
-
-# The Future
-
-I am working on implementing a team server and GUI clients along with some cool new features.
