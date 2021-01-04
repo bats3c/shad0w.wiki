@@ -387,18 +387,17 @@ Use `dotnet` to list the available .NET versions.
 
 ### GhostPack
 
-There are modules for all of the [GhostPack](https://github.com/GhostPack) binaries. This will allows you to run them from a single command, without having to execute anything.
+There are modules for all of the [GhostPack](https://github.com/GhostPack) binaries:
+* rubeus  
+* safetykatz  
+* seatbelt  
+* sharpchrome  
+* sharpdpapi  
+* sharpdump  
+* sharpup  
+* sharpwmi
 
-```
-shad0w(SYSTEM@DC01) ≫ seatbelt
-shad0w(SYSTEM@DC01) ≫ rubeus
-shad0w(SYSTEM@DC01) ≫ sharpdpapi
-shad0w(SYSTEM@DC01) ≫ sharpwmi
-shad0w(SYSTEM@DC01) ≫ sharpup
-shad0w(SYSTEM@DC01) ≫ safetykatz
-shad0w(SYSTEM@DC01) ≫ sharpdump
-shad0w(SYSTEM@DC01) ≫ sharpchrome
-```
+This will allows you to run them from a single command, without having to execute anything.
 
 ![rubeus](http://blog.dylan.codes/content/images/2020/09/shad0w_rubeus.png)
 
