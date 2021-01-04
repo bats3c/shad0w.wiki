@@ -338,9 +338,9 @@ shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
 ### Privilege Escalation
 
 Use `elevate` with the following flags for privilege escalation:  
-* -l flag will list available exploits.  
-* -c flag will check if the target is vulnerable to an exploit.  
-* -u flag will use an exploit on a target.
+* -l to list available exploits.  
+* -c to check if the target is vulnerable to an exploit.  
+* -u to use an exploit on a target.
 
 ![elevate](http://blog.dylan.codes/content/images/2020/09/shad0w_elevate.png)
 
