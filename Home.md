@@ -14,7 +14,7 @@
 * [Output](https://github.com/bats3c/shad0w/wiki#output)  
 * [No Shrink](https://github.com/bats3c/shad0w/wiki#no-shrink)  
 * [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode)  
-* [Example](https://github.com/bats3c/shad0w/wiki#example)
+* [Examples](https://github.com/bats3c/shad0w/wiki#examples)
 
 [Setting Up the C2](https://github.com/bats3c/shad0w/wiki#setting-up-the-c2)  
 * [Address](https://github.com/bats3c/shad0w/wiki#address-1)  
@@ -158,7 +158,7 @@ Because of the JSON library that the beacons uses, the file size can be quite bi
 
 To compile the beacon in debug mode, use the -d flag.
 
-### Example
+### Examples
 
 Generate a secure staged beacon in EXE format.
 
