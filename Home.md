@@ -284,7 +284,7 @@ shad0w ≫ beacons
 
 ![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
 
-To interact with a beacon, use the -i flag with the beacon number.
+Use the -i flag followed by a beacon number to interact with a beacon.
 
 ```
 shad0w ≫ beacons -i 1
@@ -346,7 +346,7 @@ Use `getpid` to get information about the process a beacon is running in.
 shad0w(SYSTEM@DC01) ≫ getpid
 ```
 
-[screenshot]
+![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
 
 Use `ps` to show current processes and information about them.
 
@@ -354,7 +354,7 @@ Use `ps` to show current processes and information about them.
 shad0w(SYSTEM@DC01) ≫ ps
 ```
 
-[screenshot]
+![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
 
 Use `migrate` to move the current beacon into a new process.
 
@@ -362,7 +362,7 @@ Use `migrate` to move the current beacon into a new process.
 shad0w(SYSTEM@DC01) ≫ migrate -p 4404
 ```
 
-[screenshot]
+![migrate](http://blog.dylan.codes/content/images/2020/09/shad0w_migrate_2.png)
 
 Use `binject` to inject a new copy of the current beacon into another process.
 
@@ -370,7 +370,7 @@ Use `binject` to inject a new copy of the current beacon into another process.
 shad0w(SYSTEM@DC01) ≫ binject -p 4404
 ```
 
-[screenshot]
+![binject](http://blog.dylan.codes/content/images/2020/09/shad0w_binject_2.png)
 
 Use `shinject` and `dllinject` to inject both raw shellcode and DLLs into a process.
 
