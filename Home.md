@@ -274,7 +274,7 @@ When the Metasploit module is ran, if it executes successfully you will be recei
 
 ![run_exploit](https://blog.dylan.codes/content/images/2020/09/shad0w_msf_intergration.png)
 
-[screenshot]
+![listener](http://blog.dylan.codes/content/images/2020/09/shad0w_msf_shad0w-2.png)
 
 # Interacting with Beacons
 
