@@ -274,8 +274,6 @@ When the Metasploit module is ran, if it executes successfully you will be recei
 
 # Interacting with Beacons
 
-Interacting with beacons is very simple.
-
 Use `beacons` to list and interact with beacons.
 
 ![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
