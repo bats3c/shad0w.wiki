@@ -240,6 +240,7 @@ shad0w listen -e 192.168.1.5
 
 [i] Starting HTTPS server (0.0.0.0:443)
 shad0w ≫
+
 No Active Beacon
 ```
 
