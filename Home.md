@@ -335,7 +335,7 @@ shad0w(SYSTEM@DC01) ≫ rm deleteme.txt
 Use `mkdir` to create a new directory.
 
 ```
-shad0w(SYSTEM@DC01) ≫ mkdir tools
+shad0w(SYSTEM@DC01) ≫ mkdir NewDirectory
 ```
 
 ![mkdir](http://blog.dylan.codes/content/images/2020/09/shad0w_mkdir.png)
