@@ -383,11 +383,7 @@ Use the -i flag to get information about modules.
 
 Use `dotnet` to list the available .NET versions.
 
-```
-shad0w(SYSTEM@DC01) ≫ dotnet
-```
-
-[screenshot]
+![dotnet](http://blog.dylan.codes/content/images/2020/09/shad0w_dotnet.png)
 
 ### GhostPack
 
