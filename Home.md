@@ -276,19 +276,11 @@ When the Metasploit module is ran, if it executes successfully you will be recei
 
 Interacting with beacons is very simple.
 
-The `beacons` command is used to list and interact with beacons.
-
-```
-shad0w ≫ beacons
-```
+Use `beacons` to list and interact with beacons.
 
 ![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
 
-Use the -i flag followed by a beacon number to interact with a beacon.
-
-```
-shad0w ≫ beacons -i 1
-```
+Use the -i flag followed by a beacon number to interact with a particular beacon.
 
 ![interact](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_2.png)
 
@@ -304,35 +296,18 @@ Use familiar Linux commands to interact with a target's file system.
 
 Use `ls` to show files in a directory.
 
-```
-shad0w(SYSTEM@DC01) ≫ ls
-```
-
 ![ls](http://blog.dylan.codes/content/images/2020/09/shad0w_ls-1.png)
 
 Use `cd` to change the current directory.
-
-```
-shad0w(SYSTEM@DC01) ≫ cd C:\Users
-```
 
 ![cd](http://blog.dylan.codes/content/images/2020/09/shad0w_cd.png)
 
 Use `pwd` to print the current working directory.  
 Use `rm` to delete files.
 
-```
-shad0w(SYSTEM@DC01) ≫ pwd  
-shad0w(SYSTEM@DC01) ≫ rm deleteme.txt
-```
-
 ![rm](http://blog.dylan.codes/content/images/2020/09/shad0w_pwd_rm.png)
 
 Use `mkdir` to create a new directory.
-
-```
-shad0w(SYSTEM@DC01) ≫ mkdir NewDirectory
-```
 
 ![mkdir](http://blog.dylan.codes/content/images/2020/09/shad0w_mkdir.png)
 
