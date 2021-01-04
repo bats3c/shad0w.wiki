@@ -270,8 +270,8 @@ The first place the beacon will callback to. This can either be a redirector or 
 It takes about 10 seconds to compile fresh payloads for use with stagers and exploits.
 
 ```
-shad0w listen -e 192.168.1.5                                                                                                                  
-                                                                                                    
+shad0w listen -e 192.168.0.20
+
 ███████╗██╗  ██╗ █████╗ ██████╗  ██████╗ ██╗    ██╗
 ██╔════╝██║  ██║██╔══██╗██╔══██╗██╔═████╗██║    ██║
 ███████╗███████║███████║██║  ██║██║██╔██║██║ █╗ ██║
