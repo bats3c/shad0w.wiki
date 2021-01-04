@@ -407,17 +407,9 @@ Using these modules, it is possible to perform a wide range of lateral movement 
 
 There is BloodHound support via the `sharphound` command. Like all modules, it supports all the command line switches of the original program.
 
-```
-shad0w(SYSTEM@DC01) ≫ sharphound
-```
+Once `sharphound` has run, use `download` to download the output.
 
-Once sharphound has run, use `download` to download the output.
-
-```
-shad0w(SYSTEM@DC01) ≫ download 20200920035847_BloodHound.zip
-```
-
-[screenshot]
+![sharphound](http://blog.dylan.codes/content/images/2020/09/shad0w_bloodhound.png)
 
 ### Mimikatz
 
