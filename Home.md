@@ -36,6 +36,7 @@
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki#socks-proxy)  
 * [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki#unmanaged-powershell)  
 * [.NET Enumeration](https://github.com/bats3c/shad0w/wiki#net-enumeration)  
+* [GhostPack](https://github.com/bats3c/shad0w/wiki#ghostpack)  
 ***
 
 # Introduction
@@ -434,8 +435,9 @@ shad0w(SYSTEM@DC01) ≫ dotnet
 
 ### GhostPack
 
-I have written modules for all of the GhostPack binarys. This allows you to run them from a single command, without having to execute anything.
+There are modules for all of the GhostPack binaries. This will allows you to run them from a single command, without having to execute anything.
 
+```
 shad0w(SYSTEM@DC01) ≫ seatbelt
 shad0w(SYSTEM@DC01) ≫ rubeus
 shad0w(SYSTEM@DC01) ≫ sharpdpapi
@@ -444,6 +446,9 @@ shad0w(SYSTEM@DC01) ≫ sharpup
 shad0w(SYSTEM@DC01) ≫ safetykatz
 shad0w(SYSTEM@DC01) ≫ sharpdump
 shad0w(SYSTEM@DC01) ≫ sharpchrome
+```
+
+[screenshot]
 
 Using these modules, it is possible to perform a range of lateral movement techniques with ease.
 
