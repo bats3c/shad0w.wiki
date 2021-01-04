@@ -373,7 +373,7 @@ Modules can be added by placing them in the scripts directory and rebuilding sha
 
 ![modules](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_l.png)
 
-Use the -m flag to import modules. This will host the modules on a random path on the C2. It will then be downloaded and invoked before the command given via -c is executed.
+Use the -m flag to import modules. This will host the modules on a random path on the C2. The module will then be downloaded and invoked before the command specified with the -c flag is executed.
 
 ![psh2](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_m.png)
 
