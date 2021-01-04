@@ -290,7 +290,7 @@ Use `help` to show the available commands.
 
 ### File System
 
-Use familiar Linux commands to interact with a target's file system.
+Shad0w uses Linux style commands to interact with a target's file system.
 
 Use `ls` to show files in a directory.
 
