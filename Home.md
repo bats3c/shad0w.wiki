@@ -52,7 +52,7 @@ shad0w is a post exploitation framework that is designed to operate covertly on 
 
 This wiki will serve as the documentation for how to use shad0w. It will be kept up to date with directions on how to use the latest features as they are released.
 
-If you want to help with the development, feel free to make pull requests or DM me on twitter @_batsec_ or on Discord at Porchetta Industries server on the shad0w channel.
+If you want to help with the development, feel free to make pull requests or DM me on twitter @_batsec_ or on Discord at the Porchetta Industries server on the shad0w channel.
 
 ### Requirements
 
