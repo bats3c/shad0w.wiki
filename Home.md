@@ -314,33 +314,17 @@ It is important once you have an active beacon that you are not confined to a si
 
 Use `getpid` to get information about the process a beacon is running in.
 
-```
-shad0w(SYSTEM@DC01) ≫ getpid
-```
-
 ![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
 
 Use `ps` to show current processes and information about them.
 
-```
-shad0w(SYSTEM@DC01) ≫ ps
-```
-
 ![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
 
-Use `migrate` to move the current beacon into a new process.
-
-```
-shad0w(SYSTEM@DC01) ≫ migrate -p 4404
-```
+Use `migrate` with the -p flag and a process number to migrate the current beacon to a new process.
 
 ![migrate](http://blog.dylan.codes/content/images/2020/09/shad0w_migrate_2.png)
 
-Use `binject` to inject a new copy of the current beacon into another process.
-
-```
-shad0w(SYSTEM@DC01) ≫ binject -p 4404
-```
+Use `binject` with the -p flag and a process number to inject a new copy of the current beacon into another process.
 
 ![binject](http://blog.dylan.codes/content/images/2020/09/shad0w_binject_2.png)
 
