@@ -282,7 +282,7 @@ Use the -i flag followed by a beacon number to interact with a particular beacon
 
 ![interact](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_2.png)
 
-When you interact with a beacon, a white bar at the bottom of the Terminal will appear holding information about the beacon.
+When you interact with a beacon, a white bar at the bottom of the Terminal will appear containing information about the beacon.
 
 ![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
 
