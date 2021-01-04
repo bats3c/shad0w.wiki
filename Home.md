@@ -13,7 +13,8 @@
 * [Output](https://github.com/bats3c/shad0w/wiki#output)  
 * [No Shrink](https://github.com/bats3c/shad0w/wiki#no-shrink)  
 * [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode)  
-* [Example](https://github.com/bats3c/shad0w/wiki#example)  
+* [Example](https://github.com/bats3c/shad0w/wiki#example)
+
 [Setting Up the C2](https://github.com/bats3c/shad0w/wiki#setting-up-the-c2)  
 * [Address](https://github.com/bats3c/shad0w/wiki#address-1)  
 * [Port](https://github.com/bats3c/shad0w/wiki#port-1)  
