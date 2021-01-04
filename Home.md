@@ -33,6 +33,7 @@
 * [Process Management](https://github.com/bats3c/shad0w/wiki#process-management)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki#privilege-escalation)  
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki#in-memory-code-execution)  
+* [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki#socks-proxy)  
 ***
 
 # Introduction
@@ -380,16 +381,17 @@ shad0w(SYSTEM@DC01) ≫ execute -f bin/mimikatz.x64.exe
 shad0w(SYSTEM@DC01) ≫ execute -f bin/mimikatz.x64.exe -p coffee
 ```
 
-## Socks Proxy
+### SOCKS Proxy
 
-A slightly custom version of sharpsocks is currently used for socks proxying. The easiest way to setup a socks connection is by using the -q flag, this will open a 'quick' connection.
+A slightly custom version of sharpsocks is currently used for SOCKS proxying. The easiest way to setup a SOCKS connection is by using the -q flag. This will open a quick connection.
 
+```
 shad0w(SYSTEM@DC01) ≫ sharpsocks -q
-shad0w_sharpsocks
+```
 
-Its also possible using the server and listen arguments to create much more complex connections.
+Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
 
-## Unmanaged PowerShell
+### Unmanaged PowerShell
 
 There is also support for unmanaged PowerShell execution. It is handled via the psh command. The usage is very flexible and allows you to perform a wide range of actions.
 
