@@ -35,6 +35,7 @@
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki#in-memory-code-execution)  
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki#socks-proxy)  
 * [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki#unmanaged-powershell)  
+* [.NET Enumeration](https://github.com/bats3c/shad0w/wiki#net-enumeration)  
 ***
 
 # Introduction
@@ -425,9 +426,11 @@ Use the -i flag to get information about modules.
 
 ### .NET Enumeration
 
-You can list the available .NET versions via the dotnet command.
+Use `dotnet` to list the available .NET versions.
 
+```
 shad0w(SYSTEM@DC01) ≫ dotnet
+```
 
 ### GhostPack
 
