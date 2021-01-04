@@ -316,7 +316,7 @@ Use `getpid` to get information about the current process a beacon is running in
 
 ![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
 
-Use `ps` to show current processes and information about them.
+Use `ps` to show current processes.
 
 ![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
 
