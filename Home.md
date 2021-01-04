@@ -383,7 +383,7 @@ shad0w(SYSTEM@DC01) ≫ execute -f bin/mimikatz.x64.exe -p coffee
 
 ### SOCKS Proxy
 
-A slightly custom version of sharpsocks is currently used for SOCKS proxying. The easiest way to setup a SOCKS connection is by using the -q flag. This will open a quick connection.
+A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying. The easiest way to setup a SOCKS connection is by using the -q flag. This will open a quick connection.
 
 ```
 shad0w(SYSTEM@DC01) ≫ sharpsocks -q
