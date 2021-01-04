@@ -37,6 +37,7 @@
 * [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki#unmanaged-powershell)  
 * [.NET Enumeration](https://github.com/bats3c/shad0w/wiki#net-enumeration)  
 * [GhostPack](https://github.com/bats3c/shad0w/wiki#ghostpack)  
+* [BloodHound](https://github.com/bats3c/shad0w/wiki#bloodhound)  
 ***
 
 # Introduction
@@ -435,7 +436,7 @@ shad0w(SYSTEM@DC01) ≫ dotnet
 
 ### GhostPack
 
-There are modules for all of the GhostPack binaries. This will allows you to run them from a single command, without having to execute anything.
+There are modules for all of the [GhostPack](https://github.com/GhostPack) binaries. This will allows you to run them from a single command, without having to execute anything.
 
 ```
 shad0w(SYSTEM@DC01) ≫ seatbelt
@@ -456,10 +457,15 @@ Using these modules, it is possible to perform a range of lateral movement techn
 
 There is BloodHound support via the `sharphound` command. Like all modules, it supports all the command line switches of the original program.
 
+```
 shad0w(SYSTEM@DC01) ≫ sharphound
-Once sharphound has run you can use the download command to download the output.
+```
 
+Once sharphound has run, use `download` to download the output.
+
+```
 shad0w(SYSTEM@DC01) ≫ download 20200920035847_BloodHound.zip
+```
 
 ### Mimikatz
 
