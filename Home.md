@@ -353,13 +353,10 @@ The file must be passed with the -f flag and any arguments with the -p flag.
 
 ### SOCKS Proxy
 
-A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying. The easiest way to setup a SOCKS connection is by using the -q flag. This will open a quick connection.
+A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
+Use the -q flag to setup a quick SOCKS connection.
 
-```
-shad0w(SYSTEM@DC01) ≫ sharpsocks -q
-```
-
-[screenshot]
+![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
 
 Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
 
