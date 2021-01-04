@@ -330,7 +330,7 @@ Use `getpid` to get information about the process a beacon is running in.
 shad0w(SYSTEM@DC01) ≫ getpid
 ```
 
-Use `ps` to list all the current processes and information about them.
+Use `ps` to show current processes and information about them.
 
 ```
 shad0w(SYSTEM@DC01) ≫ ps
