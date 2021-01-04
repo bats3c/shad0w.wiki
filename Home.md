@@ -24,7 +24,7 @@
 * [Mirror](https://github.com/bats3c/shad0w/wiki#mirror)  
 * [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode-1)  
 * [Endpoint](https://github.com/bats3c/shad0w/wiki#endpoint)  
-* [Example](https://github.com/bats3c/shad0w/wiki#example-1)  
+* [Example](https://github.com/bats3c/shad0w/wiki#example)
 
 [Catching Meterpreter Callbacks](https://github.com/bats3c/shad0w/wiki#catching-meterpreter-callbacks)
 
