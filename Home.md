@@ -421,7 +421,7 @@ Use the -c flag to execute a single PowerShell query.
 ![psh](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_c.png)
 
 Use the -l flag to list the currently available modules.  
-Modules can be added by placing them in the scripts directory and rebuilding shad0w.
+Additional modules can be added by placing them in the scripts directory and rebuilding shad0w.
 
 ![modules](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_l.png)
 
