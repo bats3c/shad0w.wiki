@@ -272,7 +272,7 @@ shad0w ≫ set -v MsfUriSize -d 1337
 
 When the Metasploit module is ran, if it executes successfully you will be receive a shad0w beacon.
 
-[screenshot]
+![run_exploit](https://blog.dylan.codes/content/images/2020/09/shad0w_msf_intergration.png)
 
 [screenshot]
 
