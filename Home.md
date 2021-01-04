@@ -286,7 +286,7 @@ The `beacons` command is used to list and interact with beacons.
 shad0w ≫ beacons
 ```
 
-[screenshot]
+![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
 
 To interact with a beacon, use the -i flag with the beacon number.
 
@@ -294,11 +294,11 @@ To interact with a beacon, use the -i flag with the beacon number.
 shad0w ≫ beacons -i 1
 ```
 
-[screenshot]
+![interact](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_2.png)
 
 When you interact with a beacon, a white bar at the bottom of the Terminal will appear holding information about the beacon.
 
-[screenshot]
+![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
 
 Use `help` to show the available commands.
 
