@@ -300,8 +300,7 @@ Use `cd` to change the current directory.
 
 ![cd](http://blog.dylan.codes/content/images/2020/09/shad0w_cd.png)
 
-Use `pwd` to print the current working directory.  
-Use `rm` to delete files.
+Use `pwd` to print the current working directory and `rm` to delete files.
 
 ![rm](http://blog.dylan.codes/content/images/2020/09/shad0w_pwd_rm.png)
 
