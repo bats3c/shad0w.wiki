@@ -310,7 +310,6 @@ Use `ls` to show files in a directory.
 
 ```
 shad0w(SYSTEM@DC01) ≫ ls
-shad0w(SYSTEM@DC01) ≫ ls C:\Users
 ```
 
 ![ls](http://blog.dylan.codes/content/images/2020/09/shad0w_ls-1.png)
