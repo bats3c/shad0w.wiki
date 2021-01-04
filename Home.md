@@ -39,7 +39,7 @@
 * [GhostPack](https://github.com/bats3c/shad0w/wiki#ghostpack)  
 * [BloodHound](https://github.com/bats3c/shad0w/wiki#bloodhound)  
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki#mimikatz)  
-* [Killing a Beacon](https://github.com/bats3c/shad0w/wiki#killing-a-beacon)
+* [Kill a Beacon](https://github.com/bats3c/shad0w/wiki#kill-a-beacon)
 ***
 
 # Overview
@@ -417,7 +417,7 @@ This option extends features even further allowing you to perform actions such a
 
 ![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
 
-### Killing a Beacon
+### Kill a Beacon
 
 Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
 
