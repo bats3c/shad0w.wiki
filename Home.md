@@ -25,6 +25,10 @@
 * [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode-1)  
 * [Endpoint](https://github.com/bats3c/shad0w/wiki#endpoint)  
 * [Example](https://github.com/bats3c/shad0w/wiki#example-1)  
+
+[Catching Meterpreter Callbacks](https://github.com/bats3c/shad0w/wiki#catching-meterpreter-callbacks)
+
+[Interacting with Beacons](https://github.com/bats3c/shad0w/wiki#interacting-with-beacons)  
 ***
 
 # Introduction
