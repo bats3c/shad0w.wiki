@@ -204,8 +204,8 @@ Victim:
 rundll32.exe update.dll,test
 ```
 
-You will see a pop-up message. If you click on OK, you will lose your beacon.  
-This is just to test the payload and not for use in the real world. 
+You will see a pop-up error message. If you click on OK, you will lose your beacon.  
+This method is just for testing the payload and is not for use in the real world. 
 
 Generate a secure static beacon in PowerShell format. Size: 3263906 bytes
 
