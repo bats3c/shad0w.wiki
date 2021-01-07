@@ -1,5 +1,3 @@
-# Catching Meterpreter Callbacks
-
 Instead of rewriting every Metasploit exploit and auxiliary module, I figured the more sane option would be to add support for Metasploit stagers. This allows you to load a shad0w beacon instead of Meterpreter. Doing this only requires a couple of extra steps.
 
 1. Make sure the LHOST and LPORT options point to the shad0w C2.
