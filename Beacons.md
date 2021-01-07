@@ -1,14 +1,14 @@
 # Beacons
 
-* [Payload](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#payload)  
-* [Address](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#address)  
-* [Port](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#port)  
-* [Jitter](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#jitter)  
-* [Format](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#format)  
-* [Output](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#output)  
-* [No Shrink](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#no-shrink)  
-* [Debug Mode](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#debug-mode)  
-* [Examples](https://github.com/bats3c/shad0w/wiki/Beacons/_edit#examples)
+* [Payload](https://github.com/bats3c/shad0w/wiki/Beacons#payload)  
+* [Address](https://github.com/bats3c/shad0w/wiki/Beacons#address)  
+* [Port](https://github.com/bats3c/shad0w/wiki/Beacons#port)  
+* [Jitter](https://github.com/bats3c/shad0w/wiki/Beacons#jitter)  
+* [Format](https://github.com/bats3c/shad0w/wiki/Beacons#format)  
+* [Output](https://github.com/bats3c/shad0w/wiki/Beacons#output)  
+* [No Shrink](https://github.com/bats3c/shad0w/wiki/Beacons#no-shrink)  
+* [Debug Mode](https://github.com/bats3c/shad0w/wiki/Beacons#debug-mode)  
+* [Examples](https://github.com/bats3c/shad0w/wiki/Beacons#examples)
 ***
 
 shad0w implants are called beacons. There are two types of beacons:
