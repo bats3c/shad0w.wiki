@@ -1,11 +1,11 @@
 * [Address](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#address)  
 * [Port](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#port)  
 * [Key](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#key)  
-* [Certificate](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2certificate)  
-* [Mirror](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2mirror)  
-* [Debug Mode](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2debug-mode)  
-* [Endpoint](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2endpoint)  
-* [Example](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2example)
+* [Certificate](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2#certificate)  
+* [Mirror](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2#mirror)  
+* [Debug Mode](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2#debug-mode)  
+* [Endpoint](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2#endpoint)  
+* [Example](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2#example)
 ***
 
 Each user must spin up their own C2 instance. This is done by using the `listen` argument when calling shad0w.
