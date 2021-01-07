@@ -13,8 +13,6 @@
 * [Endpoint](https://github.com/bats3c/shad0w/wiki#endpoint)  
 * [Example](https://github.com/bats3c/shad0w/wiki#example)
 
-[Catching Meterpreter Callbacks](https://github.com/bats3c/shad0w/wiki#catching-meterpreter-callbacks)
-
 [Interacting with Beacons](https://github.com/bats3c/shad0w/wiki#interacting-with-beacons)  
 * [File System](https://github.com/bats3c/shad0w/wiki#file-system)  
 * [Process Management](https://github.com/bats3c/shad0w/wiki#process-management)  
