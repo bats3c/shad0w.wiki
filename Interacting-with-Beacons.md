@@ -1,17 +1,15 @@
-* [File System](https://github.com/bats3c/shad0w/wiki#file-system)  
-* [Process Management](https://github.com/bats3c/shad0w/wiki#process-management)  
-* [Privilege Escalation](https://github.com/bats3c/shad0w/wiki#privilege-escalation)  
-* [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki#in-memory-code-execution)  
-* [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki#socks-proxy)  
-* [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki#unmanaged-powershell)  
-* [.NET Enumeration](https://github.com/bats3c/shad0w/wiki#net-enumeration)  
-* [GhostPack](https://github.com/bats3c/shad0w/wiki#ghostpack)  
-* [BloodHound](https://github.com/bats3c/shad0w/wiki#bloodhound)  
-* [Mimikatz](https://github.com/bats3c/shad0w/wiki#mimikatz)  
-* [Kill a Beacon](https://github.com/bats3c/shad0w/wiki#kill-a-beacon)
+* [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
+* [Process Management](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
+* [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
+* [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
+* [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#socks-proxy)  
+* [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#unmanaged-powershell)  
+* [.NET Enumeration](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#net-enumeration)  
+* [GhostPack](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#ghostpack)  
+* [BloodHound](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#bloodhound)  
+* [Mimikatz](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#mimikatz)  
+* [Kill a Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#kill-a-beacon)
 ***
-
-# Interacting with Beacons
 
 Use `beacons` to list and interact with beacons.
 
