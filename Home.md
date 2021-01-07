@@ -71,7 +71,7 @@ cd shad0w
 sudo ./shad0w install
 ```
 
-It takes about 10 minutes to build a Docker container called shad0w. 
+It takes about 10 minutes to build the Docker container. 
 
 ### Starting shad0w
 
