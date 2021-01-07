@@ -1,5 +1,3 @@
-# Table of Contents
-
 [Overview](https://github.com/bats3c/shad0w/wiki#overview)  
 * [Requirements](https://github.com/bats3c/shad0w/wiki#requirements)  
 * [Installation](https://github.com/bats3c/shad0w/wiki#installation)  
