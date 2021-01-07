@@ -9,3 +9,155 @@
 * [BloodHound](https://github.com/bats3c/shad0w/wiki#bloodhound)  
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki#mimikatz)  
 * [Kill a Beacon](https://github.com/bats3c/shad0w/wiki#kill-a-beacon)
+***
+
+# Interacting with Beacons
+
+Use `beacons` to list and interact with beacons.
+
+![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
+
+Use the -i flag followed by a beacon number to interact with a particular beacon.
+
+![interact](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_2.png)
+
+When you interact with a beacon, a white bar at the bottom of the Terminal will appear containing information about the beacon.
+
+![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
+
+Use `help` to show the available commands.
+
+### File System
+
+Shad0w uses Linux style commands to interact with a target's file system.
+
+Use `ls` to list files in a directory.
+
+![ls](http://blog.dylan.codes/content/images/2020/09/shad0w_ls-1.png)
+
+Use `cd` to change the current directory.
+
+![cd](http://blog.dylan.codes/content/images/2020/09/shad0w_cd.png)
+
+Use `pwd` to print the current working directory and `rm` to delete files.
+
+![rm](http://blog.dylan.codes/content/images/2020/09/shad0w_pwd_rm.png)
+
+Use `mkdir` to create a new directory.
+
+![mkdir](http://blog.dylan.codes/content/images/2020/09/shad0w_mkdir.png)
+
+### Process Management
+
+It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
+
+Use `getpid` to show information about the current process a beacon is running in.
+
+![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
+
+Use `ps` to show the current processes.
+
+![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
+
+Use `migrate` with the -p flag and a process number to migrate the current beacon to a new process.
+
+![migrate](http://blog.dylan.codes/content/images/2020/09/shad0w_migrate_2.png)
+
+Use `binject` with the -p flag and a process number to inject a new copy of the current beacon into another process.
+
+![binject](http://blog.dylan.codes/content/images/2020/09/shad0w_binject_2.png)
+
+Use `shinject` and `dllinject` to inject both raw shellcode and DLLs into a process.
+
+```
+shad0w(SYSTEM@DC01) ≫ shinject -p 8725 -f shellcode.bin
+shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
+```
+
+### Privilege Escalation
+
+Use `elevate` with the following flags for privilege escalation:  
+* -l to list available exploits.  
+* -c to check if the target is vulnerable to an exploit.  
+* -u to use an exploit on a target.
+
+![elevate](http://blog.dylan.codes/content/images/2020/09/shad0w_elevate.png)
+
+### In Memory Code Execution
+
+Use `execute` to execute .NET assemblies, DLLs, EXEs, JS, VBS or XSL files in memory.  
+The file must be passed with the -f flag and any arguments with the -p flag.
+
+![execute](http://blog.dylan.codes/content/images/2020/09/shad0w_execute.png)
+
+### SOCKS Proxy
+
+A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
+Use the -q flag to setup a quick SOCKS connection.
+
+![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
+
+Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
+
+### Unmanaged PowerShell
+
+Use `psh` for unmanaged PowerShell execution. This option is very flexible and allows you to perform a wide range of actions.
+
+Use the -c flag to execute a single PowerShell query.
+
+![psh](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_c.png)
+
+Use the -l flag to list the currently available modules.  
+Additional modules can be added by placing them in the scripts directory and rebuilding shad0w.
+
+![modules](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_l.png)
+
+Use the -m flag to import modules. This will host the modules on a random path on the C2. The module will then be downloaded and invoked before the command specified with the -c flag is executed.
+
+![psh2](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_m.png)
+
+Use the -i flag to get information about modules.
+
+### .NET Enumeration
+
+Use `dotnet` to list the available .NET versions.
+
+![dotnet](http://blog.dylan.codes/content/images/2020/09/shad0w_dotnet.png)
+
+### GhostPack
+
+There are modules for all of the [GhostPack](https://github.com/GhostPack) binaries:
+* rubeus  
+* safetykatz  
+* seatbelt  
+* sharpchrome  
+* sharpdpapi  
+* sharpdump  
+* sharpup  
+* sharpwmi
+
+This will allows you to run them from a single command, without having to execute anything.
+
+![rubeus](http://blog.dylan.codes/content/images/2020/09/shad0w_rubeus.png)
+
+Using these modules, it is possible to perform a wide range of lateral movement techniques.
+
+### BloodHound
+
+There is BloodHound support via the `sharphound` command. Like all modules, it supports all the command line switches of the original program.
+
+Once `sharphound` has run, use `download` to download the output.
+
+![sharphound](http://blog.dylan.codes/content/images/2020/09/shad0w_bloodhound.png)
+
+### Mimikatz
+
+This option extends features even further allowing you to perform actions such as dcsync and pth.
+
+![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
+
+### Kill a Beacon
+
+Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
+
+![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
