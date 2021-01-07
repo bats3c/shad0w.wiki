@@ -1,5 +1,3 @@
-# Beacons
-
 * [Payload](https://github.com/bats3c/shad0w/wiki/Beacons#payload)  
 * [Address](https://github.com/bats3c/shad0w/wiki/Beacons#address)  
 * [Port](https://github.com/bats3c/shad0w/wiki/Beacons#port)  
