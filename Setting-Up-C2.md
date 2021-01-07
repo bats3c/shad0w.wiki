@@ -1,11 +1,11 @@
-* [Address](https://github.com/bats3c/shad0w/wiki#address-1)  
-* [Port](https://github.com/bats3c/shad0w/wiki#port-1)  
-* [Key](https://github.com/bats3c/shad0w/wiki#key)  
-* [Certificate](https://github.com/bats3c/shad0w/wiki#certificate)  
-* [Mirror](https://github.com/bats3c/shad0w/wiki#mirror)  
-* [Debug Mode](https://github.com/bats3c/shad0w/wiki#debug-mode-1)  
-* [Endpoint](https://github.com/bats3c/shad0w/wiki#endpoint)  
-* [Example](https://github.com/bats3c/shad0w/wiki#example)
+* [Address](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#address)  
+* [Port](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#port)  
+* [Key](https://github.com/bats3c/shad0w/wiki/Setting-Up-C2#key)  
+* [Certificate](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2certificate)  
+* [Mirror](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2mirror)  
+* [Debug Mode](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2debug-mode)  
+* [Endpoint](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2endpoint)  
+* [Example](https://github.com/bats3c/shad0w/wiki#/Setting-Up-C2example)
 ***
 
 Each user must spin up their own C2 instance. This is done by using the `listen` argument when calling shad0w.
