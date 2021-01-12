@@ -19,9 +19,7 @@ docker
 In order for certain modules and scripts to run, shad0w must be installed in the /root/ directory.
 
 ```
-cd /root/
-git clone --recurse-submodules https://github.com/bats3c/shad0w.git  
-cd shad0w  
+git clone --recurse-submodules https://github.com/bats3c/shad0w.git && cd shad0w  
 sudo ./shad0w install
 ```
 
