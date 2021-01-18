@@ -4,12 +4,7 @@
 [Enumeration](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#enumeration)  
 [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
-[Modules](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#modules)  
-* [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#socks-proxy)  
-* [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#unmanaged-powershell)  
-* [GhostPack](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#ghostpack)  
-* [BloodHound](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#bloodhound)  
-* [Mimikatz](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#mimikatz)  
+[Modules](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#modules)   
 ***
 
 ### System
