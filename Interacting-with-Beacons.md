@@ -222,15 +222,6 @@ Use the -m flag to import modules. This will host the modules on a random path o
 
 Use the -i flag to get information about modules.
 
-### SOCKS Proxy
-
-A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
-Use the -q flag to setup a quick SOCKS connection.
-
-![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
-
-Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
-
 ### GhostPack
 
 There are modules for all of the [GhostPack](https://github.com/GhostPack) binaries:
@@ -249,10 +240,19 @@ This will allows you to run them from a single command, without having to execut
 
 Using these modules, it is possible to perform a wide range of lateral movement techniques.
 
-### BloodHound
+### SharpHound
 
-There is BloodHound support via the `sharphound` command. Like all modules, it supports all the command line switches of the original program.
+There is BloodHound support via the `sharphound` module. Like all modules, it supports all the command line switches of the original program.
 
 Once `sharphound` has run, use `download` to download the output.
 
 ![sharphound](http://blog.dylan.codes/content/images/2020/09/shad0w_bloodhound.png)
+
+### SOCKS Proxy
+
+A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
+Use the -q flag to setup a quick SOCKS connection.
+
+![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
+
+Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
