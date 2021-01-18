@@ -156,7 +156,18 @@ Use `mkdir` to create a new directory.
 
 ### Privilege Escalation
 
-Use `elevate` with the following flags for privilege escalation:  
+The table below contains a list of priv esc commands.
+
+```
++-------------+-------------+----------------------------------------------------------------------------------------+
+| Type        | Command     | Description                                                                            |
++-------------+-------------+----------------------------------------------------------------------------------------+
+| priv esc    | elevate     | Attempt to elevate privileges                                                          |
+| priv esc    | sharpup     | A C# port of various PowerUp functionality (performs some privilege escalation checks) |
++-------------+-------------+----------------------------------------------------------------------------------------+
+```
+
+Use `elevate` with the following flags to attempt to elevate privileges:  
 * -l to list available exploits.  
 * -c to check if the target is vulnerable to an exploit.  
 * -u to use an exploit on a target.
