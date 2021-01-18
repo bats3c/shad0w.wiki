@@ -1,6 +1,7 @@
 * [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
 * [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
 * [Process](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process)  
+* [Enumeration](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#enumeration)  
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
@@ -95,6 +96,22 @@ Use `shinject` and `dllinject` to inject both raw shellcode and DLLs into a proc
 ```
 shad0w(SYSTEM@DC01) ≫ shinject -p 8725 -f shellcode.bin
 shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
+```
+
+### Enumeration
+
+The table below contains a list of enumeration commands.
+
+```
++-------------+-------------+-------------------------------------------------------------------+
+| Type        | Command     | Description                                                       |
++-------------+-------------+-------------------------------------------------------------------+ 
+| enumeration | dotnet      | Show installed .NET versions                                      |
+| enumeration | seatbelt    | Perform a number of security oriented host-survey "safety checks" |
+| enumeration | sharpchrome | Retrieve saved logins and cookies from Google Chrome              |
+| enumeration | watson      | Show missing KBs and suggest exploits for priv esc                |
+| enumeration | whoami      | Show info about the current user                                  |  
++-------------+-------------+-------------------------------------------------------------------+
 ```
 
 ### File System
