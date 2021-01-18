@@ -197,6 +197,12 @@ The file must be passed with the -f flag and any arguments with the -p flag.
 
 ![execute](http://blog.dylan.codes/content/images/2020/09/shad0w_execute.png)
 
+### Mimikatz
+
+This option extends features even further allowing you to perform actions such as dcsync and pth.
+
+![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
+
 ### Unmanaged PowerShell
 
 Use `psh` for unmanaged PowerShell execution. This option is very flexible and allows you to perform a wide range of actions.
@@ -250,9 +256,3 @@ There is BloodHound support via the `sharphound` command. Like all modules, it s
 Once `sharphound` has run, use `download` to download the output.
 
 ![sharphound](http://blog.dylan.codes/content/images/2020/09/shad0w_bloodhound.png)
-
-### Mimikatz
-
-This option extends features even further allowing you to perform actions such as dcsync and pth.
-
-![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
