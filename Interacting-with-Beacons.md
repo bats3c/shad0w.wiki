@@ -1,6 +1,6 @@
 * [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
 * [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
-* [Process](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
+* [Process](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process)  
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
@@ -53,7 +53,24 @@ When you use `die` to kill the current beacon, you will receive a warning. When 
 
 ![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
 
-### Process Management
+### Process
+
+The table below contains a list of process commands.
+
+```
++-------------+-------------+-------------------------------------------------------------+
+| Type        | Command     | Description                                                 |
++-------------+-------------+-------------------------------------------------------------+
+| process     | getpid      | Show current process info                                   |
+| process     | binject     | Inject a new beacon into a process                          |
+| process     | dllinject   | Inject a DLL into a process                                 |
+| process     | hijack      | Hijack a running process and force it to run your shellcode |
+| process     | migrate     | Migrate a beacon to a different process                     |
+| process     | ps          | Show running processes                                      |
+| process     | sharpdump   | Create a mini dump of a process                             |
+| process     | shinject    | Execute shellcode inside a process                          |
++-------------+-------------+-------------------------------------------------------------+
+```
 
 It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
 
