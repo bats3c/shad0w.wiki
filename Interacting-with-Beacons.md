@@ -4,7 +4,7 @@
 * [Enumeration](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#enumeration)  
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
-* [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
+* [Modules](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#modules)  
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#socks-proxy)  
 * [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#unmanaged-powershell)  
 * [GhostPack](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#ghostpack)  
@@ -174,7 +174,28 @@ Use `elevate` with the following flags to attempt to elevate privileges:
 
 ![elevate](http://blog.dylan.codes/content/images/2020/09/shad0w_elevate.png)
 
-### In Memory Code Execution
+### Modules
+
+The table below contains a list of module commands.
+
+```
++-------------+-------------+--------------------------------------------------------------------------------------+
+| Type        | Command     | Description                                                                          |
++-------------+-------------+--------------------------------------------------------------------------------------+
+| module      | execute     | Execute a .NET assembly, DLL, EXE, JS, VBS or XSL file in memory                     |
+| module      | gitl        | Universally Evade Sysmon and ETW - patch the kernel to disable Windows event logging |
+| module      | lockless    | Allows for the enumeration of open file handles and the copying of locked files      |
+| module      | meterpreter | Metasploit handover module that generates and deploys a Metasploit payload in memory |
+| module      | mimikatz    | Execute Mimikatz commands in memory                                                  |
+| module      | psh         | Run unmanaged PowerShell on a session                                                |
+| module      | rubeus      | A toolset for raw Kerberos interaction and abuses                                    |
+| module      | safetykatz  | Mini dump LSASS then use Mimikatz sekurlsa::logonpasswords and sekurlsa::ekeys on it |
+| module      | sharpdpapi  | A C# port of some DPAPI functionality from Mimikatz                                  |
+| module      | sharphound  | A C# rewrite of the BloodHound3 Ingestor, targeted for .NET 4.5                      |
+| module      | sharpsocks  | Create a SOCKS tunnel over HTTP/HTTPS                                                |
+| module      | sharpwmi    | An implementation of various WMI functionality including local/remote WMI queries    |
++-------------+-------------+--------------------------------------------------------------------------------------+
+```
 
 Use `execute` to execute .NET assemblies, DLLs, EXEs, JS, VBS or XSL files in memory.  
 The file must be passed with the -f flag and any arguments with the -p flag.
