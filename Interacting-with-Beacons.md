@@ -1,7 +1,7 @@
 * [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
 * [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
+* [Process](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
-* [Process Management](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#socks-proxy)  
