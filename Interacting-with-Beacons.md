@@ -1,3 +1,4 @@
+* [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Process Management](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
@@ -10,6 +11,19 @@
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#mimikatz)  
 * [Kill a Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#kill-a-beacon)
 ***
+
+### System
+
+The table below contains a list of system commands.
+
+```
++-------------+-------------+-----------------------+  
+| Type        | Command     | Description           |
++-------------+-------------+-----------------------+  
+| system      | exit        | Exit shad0w C2        |
+| system      | help        | Show help information |
++-------------+-------------+-----------------------+  
+```
 
 Use `beacons` to list and interact with beacons.
 
