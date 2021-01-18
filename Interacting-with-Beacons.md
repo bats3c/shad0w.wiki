@@ -202,15 +202,6 @@ The file must be passed with the -f flag and any arguments with the -p flag.
 
 ![execute](http://blog.dylan.codes/content/images/2020/09/shad0w_execute.png)
 
-### SOCKS Proxy
-
-A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
-Use the -q flag to setup a quick SOCKS connection.
-
-![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
-
-Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
-
 ### Unmanaged PowerShell
 
 Use `psh` for unmanaged PowerShell execution. This option is very flexible and allows you to perform a wide range of actions.
@@ -229,6 +220,15 @@ Use the -m flag to import modules. This will host the modules on a random path o
 ![psh2](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_m.png)
 
 Use the -i flag to get information about modules.
+
+### SOCKS Proxy
+
+A slightly custom version of [SharpSocks](https://github.com/nettitude/SharpSocks) is currently used for SOCKS proxying.  
+Use the -q flag to setup a quick SOCKS connection.
+
+![socks](http://blog.dylan.codes/content/images/2020/09/shad0w_sharpsocks.png)
+
+Using the `server` and `listen` arguments, it is possible to create much more complex SOCKS connection.
 
 ### GhostPack
 
