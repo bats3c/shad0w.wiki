@@ -7,7 +7,6 @@
 * [In Memory Code Execution](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#in-memory-code-execution)  
 * [SOCKS Proxy](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#socks-proxy)  
 * [Unmanaged PowerShell](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#unmanaged-powershell)  
-* [.NET Enumeration](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#net-enumeration)  
 * [GhostPack](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#ghostpack)  
 * [BloodHound](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#bloodhound)  
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#mimikatz)  
@@ -114,6 +113,10 @@ The table below contains a list of enumeration commands.
 +-------------+-------------+-------------------------------------------------------------------+
 ```
 
+Use `dotnet` to show installed .NET versions.
+
+![dotnet](http://blog.dylan.codes/content/images/2020/09/shad0w_dotnet.png)
+
 ### File System
 
 The table below contains a list of file system commands.
@@ -194,12 +197,6 @@ Use the -m flag to import modules. This will host the modules on a random path o
 ![psh2](http://blog.dylan.codes/content/images/2020/09/shad0w_psh_m.png)
 
 Use the -i flag to get information about modules.
-
-### .NET Enumeration
-
-Use `dotnet` to list the available .NET versions.
-
-![dotnet](http://blog.dylan.codes/content/images/2020/09/shad0w_dotnet.png)
 
 ### GhostPack
 
