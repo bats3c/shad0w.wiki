@@ -1,5 +1,5 @@
-* [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
 * [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
+* [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Process Management](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
 * [Privilege Escalation](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#privilege-escalation)  
