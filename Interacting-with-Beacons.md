@@ -197,7 +197,7 @@ The table below contains a list of module commands.
 +-------------+-------------+--------------------------------------------------------------------------------------+
 ```
 
-Use `execute` to execute .NET assemblies, DLLs, EXEs, JS, VBS or XSL files in memory.  
+Use `execute` to execute a .NET assembly, DLL, EXE, JS, VBS or XSL file in memory.  
 The file must be passed with the -f flag and any arguments with the -p flag.
 
 ![execute](http://blog.dylan.codes/content/images/2020/09/shad0w_execute.png)
