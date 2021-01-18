@@ -74,11 +74,11 @@ The table below contains a list of process commands.
 
 It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
 
-Use `getpid` to show information about the current process a beacon is running in.
+Use `getpid` to show current process info a beacon is running in.
 
 ![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
 
-Use `ps` to show the current processes.
+Use `ps` to show running processes.
 
 ![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
 
