@@ -40,8 +40,6 @@ The table below contains a list of beacon commands.
 +-------------+-------------+------------------------------------------+
 ```
 
-Use `beacons` to list and interact with beacons.
-
 ![beacons](http://blog.dylan.codes/content/images/2020/09/shad0w_beacons_1.png)
 
 Use the -i flag followed by a beacon number to interact with a particular beacon.
