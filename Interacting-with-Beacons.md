@@ -1,3 +1,4 @@
+* [Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#beacon)
 * [System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#system)
 * [File System](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#file-system)  
 * [Process Management](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#process-management)  
@@ -23,6 +24,20 @@ The table below contains a list of system commands.
 | system      | exit        | Exit shad0w C2        |
 | system      | help        | Show help information |
 +-------------+-------------+-----------------------+  
+```
+
+### Beacon
+
+The table below contains a list of beacon commands.
+
+```
++-------------+-------------+------------------------------------------+
+| Type        | Command     | Description                              |
++-------------+-------------+------------------------------------------+
+| beacon      | beacons     | Interact with or display current beacons |
+| beacon      | die         | Kill the current beacon                  |
+| beacon      | set         | Set the value of a variable              |
++-------------+-------------+------------------------------------------+
 ```
 
 Use `beacons` to list and interact with beacons.
