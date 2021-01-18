@@ -10,7 +10,6 @@
 * [GhostPack](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#ghostpack)  
 * [BloodHound](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#bloodhound)  
 * [Mimikatz](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#mimikatz)  
-* [Kill a Beacon](https://github.com/bats3c/shad0w/wiki/Interacting-with-Beacons#kill-a-beacon)
 ***
 
 ### System
@@ -49,6 +48,10 @@ Use the -i flag followed by a beacon number to interact with a particular beacon
 When you interact with a beacon, a white bar at the bottom of the Terminal will appear containing information about the beacon.
 
 ![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
+
+Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
+
+![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
 
 ### File System
 
@@ -195,9 +198,3 @@ Once `sharphound` has run, use `download` to download the output.
 This option extends features even further allowing you to perform actions such as dcsync and pth.
 
 ![mimikatz](http://blog.dylan.codes/content/images/2020/09/shad0w_mimikatz_dcsync.png)
-
-### Kill a Beacon
-
-Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
-
-![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
