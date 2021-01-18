@@ -53,6 +53,33 @@ When you use `die` to kill the current beacon, you will receive a warning. When 
 
 ![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
 
+### Process Management
+
+It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
+
+Use `getpid` to show information about the current process a beacon is running in.
+
+![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
+
+Use `ps` to show the current processes.
+
+![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
+
+Use `migrate` with the -p flag and a process number to migrate the current beacon to a new process.
+
+![migrate](http://blog.dylan.codes/content/images/2020/09/shad0w_migrate_2.png)
+
+Use `binject` with the -p flag and a process number to inject a new copy of the current beacon into another process.
+
+![binject](http://blog.dylan.codes/content/images/2020/09/shad0w_binject_2.png)
+
+Use `shinject` and `dllinject` to inject both raw shellcode and DLLs into a process.
+
+```
+shad0w(SYSTEM@DC01) ≫ shinject -p 8725 -f shellcode.bin
+shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
+```
+
 ### File System
 
 The table below contains a list of file system commands.
@@ -89,33 +116,6 @@ Use `pwd` to print the current working directory and `rm` to delete files.
 Use `mkdir` to create a new directory.
 
 ![mkdir](http://blog.dylan.codes/content/images/2020/09/shad0w_mkdir.png)
-
-### Process Management
-
-It is important once you have an active beacon that you are not confined to a single process. Shad0w allows you to list, migrate and spawn new beacons and processes.
-
-Use `getpid` to show information about the current process a beacon is running in.
-
-![getpid](http://blog.dylan.codes/content/images/2020/09/shad0w_getpid.png)
-
-Use `ps` to show the current processes.
-
-![ps](http://blog.dylan.codes/content/images/2020/09/shad0w_ps.png)
-
-Use `migrate` with the -p flag and a process number to migrate the current beacon to a new process.
-
-![migrate](http://blog.dylan.codes/content/images/2020/09/shad0w_migrate_2.png)
-
-Use `binject` with the -p flag and a process number to inject a new copy of the current beacon into another process.
-
-![binject](http://blog.dylan.codes/content/images/2020/09/shad0w_binject_2.png)
-
-Use `shinject` and `dllinject` to inject both raw shellcode and DLLs into a process.
-
-```
-shad0w(SYSTEM@DC01) ≫ shinject -p 8725 -f shellcode.bin
-shad0w(SYSTEM@DC01) ≫ dllinject -p 4267 -f yourfile.dll
-```
 
 ### Privilege Escalation
 
