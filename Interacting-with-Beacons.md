@@ -49,7 +49,7 @@ When you interact with a beacon, a white bar at the bottom of the Terminal will 
 
 ![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
 
-Use `die` to kill a beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
+Use `die` to kill the current beacon. You will receive a warning. When you provide the -y command the beacon will be killed.
 
 ![die](http://blog.dylan.codes/content/images/2020/09/shad0w_die.png)
 
