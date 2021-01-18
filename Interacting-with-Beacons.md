@@ -205,7 +205,7 @@ This option extends features even further allowing you to perform actions such a
 
 ### Unmanaged PowerShell
 
-Use `psh` for unmanaged PowerShell execution. This option is very flexible and allows you to perform a wide range of actions.
+Use `psh` to run unmanaged PowerShell on a session. This option is very flexible and allows you to perform a wide range of actions.
 
 Use the -c flag to execute a single PowerShell query.
 
