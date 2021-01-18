@@ -50,8 +50,6 @@ When you interact with a beacon, a white bar at the bottom of the Terminal will 
 
 ![bar](http://blog.dylan.codes/content/images/2020/09/shad0w_bottom_bar-1.png)
 
-Use `help` to show the available commands.
-
 ### File System
 
 The table below contains a list of file system commands.
