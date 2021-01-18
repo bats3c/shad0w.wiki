@@ -27,6 +27,23 @@ Use `help` to show the available commands.
 
 ### File System
 
+The table below contains a list of file system commands.
+
+```
++-------------+-------------+------------------------------------------------+
+| Type        | Command     | Description                                    |
++-------------+-------------+------------------------------------------------+                                                                        
+| file system | cat         | Show the contents of a file on a target        |
+| file system | cd          | Change the working directory on a target       |
+| file system | download    | Download a file from a target                  |
+| file system | ls          | List the files in a directory on a target      |
+| file system | mkdir       | Create a new directory on a target             |
+| file system | pwd         | Show the current working directory on a target |
+| file system | rm          | Delete a file on a target                      |
+| file system | upload      | Upload a file to a target                      |
++-------------+-------------+------------------------------------------------+                                                                        
+```
+
 Shad0w uses Linux style commands to interact with a target's file system.
 
 Use `ls` to list files in a directory.
