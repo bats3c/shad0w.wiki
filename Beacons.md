@@ -41,7 +41,7 @@ There is also support for Metasploit reverse_https stagers, which will be covere
 
 ### Payload
 
-Use the -p flag to set the payload. The format consists of arch/os/secure or static.
+Use the -p flag to set the payload. The format consists of arch/os/secure/static.
 
 To generate a 64-bit Windows secure staged beacon, use `x64/windows/secure`.  
 To generate a 64-bit Windows static beacon, use `x64/windows/secure/static`. 
