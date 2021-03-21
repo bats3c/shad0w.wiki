@@ -28,13 +28,13 @@ Use the -p flag to set the port that the C2 will listen on.
 
 ### Key
 
-Use the -k flag to tell the C2 to use different keys.  
-You are also able generate new defaults by running `make` in the `certs` directory.
+Use the -k flag to set the private key for the HTTPS server.  
+Generate new defaults by running `make` in the `certs` directory.
 
 ### Certificate
 
-Use the -c flag to tell the C2 to use different certificates.  
-You are also able generate new defaults by running `make` in the `certs` directory.
+Use the -c flag to set the certificate for the HTTPS server.  
+Generate new defaults by running `make` in the `certs` directory.
 
 ### Mirror
 
