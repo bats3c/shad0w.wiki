@@ -76,7 +76,7 @@ Use the -o flag to set the file used to store the generated beacon.
 
 Use the -n flag to set this option.  
 Because of the JSON library that beacons use, the file size can be quite large.  
-To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io). 
+To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io).  
 Obfuscation methods are then leveraged to hide the fact that UPX was used.
 
 ### Debug Mode
