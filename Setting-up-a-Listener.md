@@ -46,7 +46,7 @@ Use the -d flag to turn on debug mode.
 
 ### Endpoint
 
-Use the -e flag to set the IP address where the beacon will callback to.  
+Use the -e flag to set the IP address where the beacon will callback.  
 This can either be a redirector or the C2 depending on your tradecraft and should be the same IP address you used for -H when creating a beacon.
 
 ### Example
