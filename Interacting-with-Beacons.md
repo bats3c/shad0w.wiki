@@ -234,7 +234,7 @@ shad0w contains modules for all of the [GhostPack](https://github.com/GhostPack)
 * sharpup  
 * sharpwmi
 
-This will allows you to run them from a single command, without having to execute anything.
+This will allows you to run any of the modules from a single command, without having to execute anything.
 
 ![rubeus](http://blog.dylan.codes/content/images/2020/09/shad0w_rubeus.png)
 
