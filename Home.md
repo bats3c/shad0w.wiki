@@ -9,8 +9,8 @@ If you want to help with the development, feel free to make pull requests or DM 
 shad0w is designed to be ran inside of Docker. This will make life easier for the operator as it has some very specific dependencies which are required for it to function correctly.
 
 ```
-sudo apt install -y docker.io
-sudo systemctl enable docker --now
+apt install -y docker.io
+systemctl enable docker --now
 docker
 ```
 
@@ -19,8 +19,10 @@ docker
 In order for certain modules and scripts to run, shad0w must be installed in the /root/ directory.
 
 ```
-git clone --recurse-submodules https://github.com/bats3c/shad0w.git && cd shad0w  
-sudo ./shad0w install
+cd /root/
+git clone --recurse-submodules https://github.com/bats3c/shad0w.git
+cd shad0w  
+./shad0w install
 ```
 
 It takes about 10 minutes to build the Docker container. 
