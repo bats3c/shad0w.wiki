@@ -50,31 +50,38 @@ Currently there is only support for 64-bit Windows. In the future, there will be
 
 ### Address
 
-The IP address or domain that the beacon will callback to. This can either be a redirector or the C2 depending on your tradecraft. This option is set with the -H flag.
+Use the -H flag to set the IP address or domain that the beacon will callback to.
+This can either be a redirector or the C2 depending on your tradecraft.
 
 ### Port
 
-The port that the beacon will call back on. By default, this is set to 443. This option can be changed with the -P flag.
+Use the -p flag to set the port that the beacon will call back on. 
+By default, this is set to 443.
 
 ### Jitter
 
-The delay between callbacks that the beacon will make. By default, this is set to 1 second. This option can be changed with the -j flag.
+Use the -j flag to set the delay between callbacks that the beacon will make.
+By default, this is set to 1 second.
 
 ### Format
 
-The format of the beacon. Currently there are 4 different formats: EXE, DLL, PowerShell and shellcode. They correspond to exe, dll, psh and raw respectively. This option is set with the -f flag.
+Use with the -f flag to set the format of the beacon to EXE, DLL, PowerShell or shellcode. 
+These options correspond to exe, dll, psh and raw respectively.
 
 ### Output
 
-The file used to store the generated beacon. This option is set with the -o flag.
+Use the -o flag to set the file used to store the generated beacon.
 
 ### No Shrink
 
-Because of the JSON library that the beacons use, the file size can be quite large. To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io). Obfuscation methods are then leveraged to hide the fact that UPX was used. This option is set with the -n flag.
+Use the -n flag to set this option.
+Because of the JSON library that beacons use, the file size can be quite large. 
+To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io).
+Obfuscation methods are then leveraged to hide the fact that UPX was used. 
 
 ### Debug Mode
 
-To compile the beacon in debug mode, use the -d flag.
+Use the -d flag to compile the beacon in debug mode.
 
 ### Examples
 
