@@ -50,22 +50,22 @@ Currently there is only support for 64-bit Windows. In the future, there will be
 
 ### Address
 
-Use the -H flag to set the IP address or domain that the beacon will callback to.
+Use the -H flag to set the IP address or domain that the beacon will callback to.  
 This can either be a redirector or the C2 depending on your tradecraft.
 
 ### Port
 
-Use the -p flag to set the port that the beacon will call back on. 
+Use the -p flag to set the port that the beacon will call back on.  
 By default, this is set to 443.
 
 ### Jitter
 
-Use the -j flag to set the delay between callbacks that the beacon will make.
+Use the -j flag to set the delay between callbacks that the beacon will make.  
 By default, this is set to 1 second.
 
 ### Format
 
-Use with the -f flag to set the format of the beacon to EXE, DLL, PowerShell or shellcode. 
+Use with the -f flag to set the format of the beacon to EXE, DLL, PowerShell or shellcode.  
 These options correspond to exe, dll, psh and raw respectively.
 
 ### Output
@@ -74,10 +74,10 @@ Use the -o flag to set the file used to store the generated beacon.
 
 ### No Shrink
 
-Use the -n flag to set this option.
-Because of the JSON library that beacons use, the file size can be quite large. 
-To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io).
-Obfuscation methods are then leveraged to hide the fact that UPX was used. 
+Use the -n flag to set this option.  
+Because of the JSON library that beacons use, the file size can be quite large.  
+To reduce the file size, the EXE will be compressed via [UPX](https://upx.github.io). 
+Obfuscation methods are then leveraged to hide the fact that UPX was used.
 
 ### Debug Mode
 
@@ -117,7 +117,6 @@ exploits, etc, staged payloads are recommended as they are much smaller and easi
 ```
 
 * Generate a 64-bit Windows secure static beacon in DLL format.  
-Size: 753648 bytes  
 This payload can be used for persistence or DLL hijacking.
 
 ```
