@@ -224,7 +224,7 @@ Use the -i flag to get information about modules.
 
 ### GhostPack
 
-shad0w contains modules for all [GhostPack](https://github.com/GhostPack) binaries:
+shad0w contains modules for all of the [GhostPack](https://github.com/GhostPack) binaries:
 * rubeus  
 * safetykatz  
 * seatbelt  
