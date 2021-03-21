@@ -242,7 +242,7 @@ Using these modules, it is possible to perform a wide range of lateral movement 
 
 ### SharpHound
 
-BloodHound is supported via the `sharphound` module and supports all of the command line switches of the original program.
+BloodHound is supported via the `sharphound` module and has all of the command line switches of the original program.
 
 Once `sharphound` has run, use `download` to grab the zip file.
 
