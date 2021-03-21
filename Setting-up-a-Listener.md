@@ -20,19 +20,21 @@ optional arguments:
 
 ### Address
 
-The IP address that the C2 will listen on. This option is set with the -a flag.
+Use the -a flag to set the IP address that the C2 will listen on.
 
 ### Port
 
-The port that the C2 will listen on. This option is set with the -p flag.
+Use the -p flag to set the port that the C2 will listen on.
 
 ### Key
 
-By using the -k flag, you are able to tell the C2 to use different keys. You are also able generate new defaults by running `make` in the `certs` directory.
+Use the -k flag to tell the C2 to use different keys.  
+You are also able generate new defaults by running `make` in the `certs` directory.
 
 ### Certificate
 
-By using the -c flag, you are able to tell the C2 to use different certificates. You are also able generate new defaults by running `make` in the `certs` directory.
+Use the -c flag to tell the C2 to use different certificates.  
+You are also able generate new defaults by running `make` in the `certs` directory.
 
 ### Mirror
 
@@ -40,11 +42,12 @@ The C2 provides the ability to live proxy a website. If connected to by a web br
 
 ### Debug Mode
 
-This option is set with the -d flag.
+Use the -d flag to turn on debug mode.
 
 ### Endpoint
 
-The first place the beacon will callback to. This can either be a redirector or the C2 depending on your tradecraft. This should be the same option you set for -H when creating a beacon. This option is set with the -e flag.
+Use the -e flag to set the IP address where the beacon will callback to.  
+This can either be a redirector or the C2 depending on your tradecraft and should be the same IP address you used for -H when creating a beacon.
 
 ### Example
 
