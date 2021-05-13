@@ -16,7 +16,7 @@ docker
 
 ### Installation
 
-In order for certain modules and scripts to run, shad0w must be installed in the /root/ directory.
+In order for certain modules and scripts to run, **shad0w must be installed in the /root/ directory.**
 
 ```
 cd /root/
